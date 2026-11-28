@@ -83,12 +83,23 @@
     </div>
 
     {% if page.faqs %}
-    <section class="servicio-faq" aria-labelledby="servicio-faq-titulo">
+    <section class="servicio-faq faq-section" aria-labelledby="servicio-faq-titulo">
       <h2 id="servicio-faq-titulo">Preguntas frecuentes</h2>
-      {% for item in page.faqs %}
-      <h3>{{ item.q }}</h3>
-      <p>{{ item.a }}</p>
-      {% endfor %}
+      <div class="faq-container">
+        {% for item in page.faqs %}
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-{{ forloop.index }}">
+              <span>{{ item.q }}</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-{{ forloop.index }}">
+            <div><p>{{ item.a }}</p></div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
     </section>
     {% endif %}
 

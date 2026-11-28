@@ -843,6 +843,7 @@ footer .footer-inner p a{color:inherit}
 .item-link::after{content:" ›"}
 .item-link:hover{text-decoration:underline}
 .servicio-faq{margin-top:2.5rem}
-.servicio-faq h2{color:var(--primario)}
-.servicio-faq h3{font-size:1.05rem;margin:1.4rem 0 .3rem}
+.servicio-faq h2{color:var(--primario);text-align:left}
+.servicio-faq{padding-left:0;padding-right:0}
 .servicio-cta-alt{margin:.8rem 0 0;font-weight:400 !important;font-size:.95rem}
+.servicio-cta-alt a{color:var(--primario);font-weight:700}
