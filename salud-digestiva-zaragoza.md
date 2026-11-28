@@ -1,9 +1,9 @@
 ---
 layout: servicio
 title: "Salud digestiva con PNI en Zaragoza"
-h1: "Hinchazón, SIBO y digestiones pesadas: consulta de PNI en Zaragoza"
-meta_title: "SIBO, hinchazón y reflujo: PNI en Zaragoza | Idoia Chair"
-meta_description: "Consulta de PNI en Zaragoza y online para hinchazón abdominal, SIBO, reflujo, gastritis y Helicobacter. Primera consulta de 60-90 min, 90 €."
+h1: "Hinchazón, SIBO y colon irritable: consulta de PNI en Zaragoza"
+meta_title: "SIBO, hinchazón y colon irritable: PNI en Zaragoza | Idoia Chair"
+meta_description: "Consulta de PNI en Zaragoza y online para hinchazón abdominal, SIBO, colon irritable, reflujo y Helicobacter. Primera consulta de 60-90 min, 90 €."
 permalink: /salud-digestiva-zaragoza/
 service_type: "Psiconeuroinmunología para problemas digestivos"
 blog_category: Digestivo
@@ -25,8 +25,9 @@ Si tienes la tripa hinchada, gases, digestiones pesadas, reflujo o vas al baño 
 - Alteraciones de la microbiota
 - Gastritis
 - Helicobacter pylori
-- Disbiosis
-- SIBO
+- Disbiosis, también después de antibióticos o de una gastroenteritis
+- SIBO y sobrecrecimiento de hongos
+- Colon irritable (SII)
 - Parásitos
 - Abdomen hinchado
 - Estreñimiento
@@ -35,7 +36,7 @@ Si tienes la tripa hinchada, gases, digestiones pesadas, reflujo o vas al baño 
 
 ## Cómo lo trabajo
 
-Me baso en tus síntomas, no en un protocolo. Dos personas con el mismo diagnóstico de SIBO pueden necesitar planes muy distintos, porque comen distinto, duermen distinto y viven situaciones distintas.
+Me baso en tus síntomas, no en un protocolo. Dos personas con el mismo diagnóstico de SIBO o de colon irritable pueden necesitar planes muy distintos, porque comen distinto, duermen distinto y viven situaciones distintas.
 
 En digestivo miro más allá de la comida. El estrés cambia cómo se mueve tu intestino, dormir mal altera tu microbiota y un antibiótico de hace años puede seguir pesando. Por eso en consulta te pregunto por todo eso.
 

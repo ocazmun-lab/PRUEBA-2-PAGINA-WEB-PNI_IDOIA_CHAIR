@@ -1,9 +1,9 @@
 ---
 layout: servicio
 title: "Salud hormonal con PNI en Zaragoza"
-h1: "SOP, dolor menstrual y amenorrea: consulta de PNI en Zaragoza"
+h1: "SOP, dolor menstrual y alteraciones del ciclo: consulta de PNI en Zaragoza"
 meta_title: "SOP y dolor menstrual: consulta de PNI en Zaragoza | Idoia Chair"
-meta_description: "Consulta de PNI en Zaragoza y online para SOP, dolor menstrual y amenorrea. Primera consulta de 60-90 min, 90 €."
+meta_description: "Consulta de PNI en Zaragoza y online para SOP, dolor menstrual, amenorrea y perimenopausia. Primera consulta de 60-90 min, 90 €."
 permalink: /salud-hormonal-zaragoza/
 service_type: "Psiconeuroinmunología para desórdenes hormonales"
 blog_category: Hormonal
@@ -16,13 +16,15 @@ faqs:
     a: "Sí, en paralelo a tu ginecóloga o a tu clínica de fertilidad."
 ---
 
-Si la regla te duele hasta dejarte en el sofá, te han diagnosticado SOP o hace meses que no te baja, esta página es para ti.
+Si la regla te duele hasta dejarte en el sofá, tus ciclos van a su aire, te han diagnosticado SOP o estás entrando en la perimenopausia, esta página es para ti.
 
 ## Qué trato
 
 - Dolor menstrual
 - Síndrome de ovario poliquístico (SOP)
-- Amenorrea
+- Amenorrea y ciclos irregulares
+- Síndrome premenstrual
+- Perimenopausia y menopausia
 
 ## Cómo lo trabajo
 
