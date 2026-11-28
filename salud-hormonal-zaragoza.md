@@ -12,8 +12,6 @@ faqs:
     a: "Sí. Los tengo en cuenta, y la decisión de tomarlos o dejarlos es tuya y de tu ginecóloga."
   - q: "¿Necesito una analítica hormonal?"
     a: "Normalmente no. Me baso en tus síntomas y en tu ciclo, y solo te pediría una si la viera necesaria. Si tienes analíticas recientes, tráelas y las reviso."
-  - q: "¿Trabajas con mujeres que buscan embarazo?"
-    a: "Sí, en paralelo a tu ginecóloga o a tu clínica de fertilidad."
 ---
 
 Si la regla te duele hasta dejarte en el sofá, tus ciclos van a su aire, te han diagnosticado SOP o estás entrando en la perimenopausia, esta página es para ti.
