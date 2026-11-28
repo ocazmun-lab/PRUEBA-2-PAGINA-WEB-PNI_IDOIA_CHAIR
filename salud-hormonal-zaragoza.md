@@ -9,20 +9,16 @@ service_type: "Psiconeuroinmunología para desórdenes hormonales"
 blog_category: Hormonal
 faqs:
   - q: "¿Puedo venir si tomo anticonceptivos?"
-    a: "Sí. Los tenemos en cuenta en la valoración. No te voy a pedir que los dejes; esa decisión es tuya y de tu ginecóloga."
+    a: "Sí. Los tengo en cuenta, y la decisión de tomarlos o dejarlos es tuya y de tu ginecóloga."
+  - q: "¿Necesito una analítica hormonal?"
+    a: "No es necesaria. Me baso en tus síntomas y en tu ciclo. Si tienes analíticas recientes, tráelas y las reviso."
   - q: "¿Trabajas con mujeres que buscan embarazo?"
-    a: "Sí, como apoyo en paralelo a tu ginecóloga o a tu clínica de fertilidad, cuidando la alimentación, el sueño y el estrés."
-  - q: "¿Qué analíticas me sirven?"
-    a: "Cualquier analítica reciente ayuda: hormonas del ciclo, tiroides, glucosa e insulina, hierro y vitamina D. Si no tienes ninguna, podemos empezar igual."
+    a: "Sí, en paralelo a tu ginecóloga o a tu clínica de fertilidad."
 ---
 
-## ¿Te pasa esto?
+Si la regla te duele hasta dejarte en el sofá, tus ciclos van a su aire, te han diagnosticado SOP o estás entrando en la perimenopausia, esta página es para ti.
 
-La regla te deja en el sofá un día o dos al mes. O tienes ciclos de 40, 50 días, o directamente no te baja. Te han diagnosticado SOP y la única opción que te han dado es la píldora. O estás cerca de los 45, duermes peor, tienes sofocos y no te reconoces.
-
-El dolor fuerte no es algo que tengas que aguantar, y un ciclo irregular te está diciendo algo de tu cuerpo.
-
-## Qué trato en consulta
+## Qué trato
 
 - Síndrome de ovario poliquístico (SOP)
 - Dolor menstrual intenso
@@ -30,14 +26,14 @@ El dolor fuerte no es algo que tengas que aguantar, y un ciclo irregular te est�
 - Síndrome premenstrual
 - Perimenopausia y menopausia
 
-## Cómo lo enfoco desde la PNI
+## Cómo lo trabajo
 
-Las hormonas del ciclo dependen de muchas cosas a la vez: de cómo manejas el azúcar, de la inflamación, del estrés, de cómo duermes y de tu intestino, que también interviene en eliminar estrógenos. En el SOP, por ejemplo, la insulina suele tener mucho peso.
+Tus hormonas responden a cómo comes, cómo duermes, cuánto estrés llevas encima y cómo está tu intestino. Por eso miro todo eso a la vez, a partir de lo que me cuentas de tu ciclo y de tu día a día.
 
-En la primera consulta repasamos tu ciclo, tus síntomas, tus analíticas y tus hábitos. Después te envío un plan con alimentación, descanso, manejo del estrés y suplementación si hace falta. En las revisiones vemos cómo cambia tu ciclo y ajustamos.
+Cada mujer llega con una historia distinta, y el plan se hace a su medida. No suelo pedir pruebas. Si ya tienes analíticas o informes de tu ginecóloga, los revisamos juntas.
 
-## Online o a domicilio
+## La consulta
 
-Puedes hacer la consulta online desde cualquier sitio, o a domicilio si vives en Zaragoza o alrededores.
+La primera dura entre 60 y 90 minutos y cuesta 90 €. Después te envío tu plan por escrito. Puede ser online o a domicilio en Zaragoza. Tienes los [precios y el resto de detalles en la portada](/#precios).
 
-En el blog tienes más sobre [el SOP y lo que se puede trabajar desde la PNI](/blog/pni-y-sop/) y sobre [el dolor menstrual](/blog/dolor-menstrual/).
+En el blog tienes más sobre [el SOP](/blog/pni-y-sop/) y sobre [el dolor menstrual](/blog/dolor-menstrual/).

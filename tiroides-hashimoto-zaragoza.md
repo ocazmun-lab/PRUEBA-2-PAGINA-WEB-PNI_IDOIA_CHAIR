@@ -9,34 +9,29 @@ service_type: "Psiconeuroinmunología para alteraciones de tiroides"
 blog_category: Hormonal
 faqs:
   - q: "¿Tengo que dejar mi medicación de tiroides?"
-    a: "No. Tu medicación la lleva tu endocrino y no la toco. Lo que trabajamos va en paralelo: alimentación, nutrientes que necesita la tiroides, intestino, sueño y estrés."
-  - q: "¿Tengo que quitar el gluten si tengo Hashimoto?"
-    a: "Depende de cada persona. Lo valoramos según tus síntomas y tus analíticas, sin quitar alimentos porque sí."
-  - q: "¿Qué analíticas debería traer?"
-    a: "TSH, T4 libre, T3 libre y anticuerpos (anti-TPO y anti-tiroglobulina) si los tienes. También hierro, ferritina, vitamina D y B12."
+    a: "No. Tu medicación la lleva tu endocrino y no la toco. Lo que hacemos en consulta va en paralelo."
+  - q: "¿Tengo que quitar el gluten?"
+    a: "Depende de ti. Lo valoramos según tus síntomas, sin quitar alimentos porque sí."
+  - q: "¿Tengo que traer analíticas?"
+    a: "No es obligatorio. Si tienes analíticas de tiroides, las reviso contigo, pero trabajo sobre todo a partir de tus síntomas."
 ---
 
-## ¿Te pasa esto?
+Si tienes Hashimoto, hipotiroidismo, Graves o hipertiroidismo y quieres trabajar lo que tu tratamiento médico no cubre, aquí te cuento cómo lo hago.
 
-Te diagnosticaron Hashimoto o hipotiroidismo, tomas tu pastilla, la TSH ya sale bien y aun así sigues cansada. Tienes frío, se te cae el pelo, te cuesta concentrarte y has subido de peso sin cambiar nada.
-
-Que la analítica esté en rango no significa que te encuentres bien, y eso tiene explicación.
-
-## Qué trato en consulta
+## Qué trato
 
 - Tiroiditis de Hashimoto
 - Hipotiroidismo
 - Hipertiroidismo y enfermedad de Graves
-- Cansancio que sigue a pesar del tratamiento
 
-## Cómo lo enfoco desde la PNI
+## Cómo lo trabajo
 
-Hashimoto y Graves son enfermedades autoinmunes: el problema empieza en el sistema inmune, no solo en la tiroides. Por eso miro también el intestino, la inflamación, el estrés y si te faltan nutrientes que la tiroides necesita, como el hierro, el selenio, el yodo o la vitamina D.
+Hashimoto y Graves son enfermedades autoinmunes, así que miro también tu sistema inmune, tu intestino, tu descanso y el estrés que llevas. Todo eso influye en cómo te encuentras, además de la tiroides.
 
-En la primera consulta revisamos tus analíticas, tus síntomas y tu día a día. Te envío un plan con alimentación, hábitos y suplementación si hace falta, siempre compatible con el tratamiento de tu endocrino. En los seguimientos vemos cómo responde tu cuerpo y ajustamos.
+Parto de tus síntomas y de tu forma de vivir, y con eso hago un plan solo para ti, compatible con el tratamiento de tu endocrino. No suelo pedir pruebas. Si ya tienes analíticas, las revisamos en consulta.
 
-## Online o a domicilio
+## La consulta
 
-La consulta es online, desde cualquier sitio, o a domicilio en Zaragoza y alrededores.
+La primera dura entre 60 y 90 minutos y cuesta 90 €. Después te envío tu plan por escrito. Puede ser online o a domicilio en Zaragoza. Tienes los [precios y el resto de detalles en la portada](/#precios).
 
-Si quieres leer más, en el blog explico [cómo leer tu analítica de tiroides y por qué puedes seguir cansada con Hashimoto](/blog/hashimoto-y-pni/).
+Si quieres leer más, en el blog tienes un artículo sobre [Hashimoto y cómo leer tu analítica de tiroides](/blog/hashimoto-y-pni/).
