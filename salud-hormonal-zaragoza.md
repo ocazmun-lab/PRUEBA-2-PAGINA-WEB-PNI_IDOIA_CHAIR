@@ -10,7 +10,7 @@ blog_category: Hormonal
 faqs:
   - q: "¿Necesito un diagnóstico para pedir cita?"
     a: "No. Puedes pedir cita con un diagnóstico de SOP o solo con síntomas: reglas que duelen mucho, ciclos irregulares o cambios de ánimo antes de la regla."
-  - q: "¿Puedo venir si tomo anticonceptivos?"
+  - q: "¿Puedo hacer la consulta si tomo anticonceptivos?"
     a: "Sí. Los tengo en cuenta, y la decisión de tomarlos o dejarlos es tuya y de tu ginecóloga."
 ---
 
