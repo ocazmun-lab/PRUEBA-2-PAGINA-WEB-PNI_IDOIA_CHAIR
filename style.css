@@ -847,17 +847,3 @@ footer .footer-inner p a{color:inherit}
 .servicio-faq{padding-left:0;padding-right:0}
 .servicio-cta-alt{margin:.8rem 0 0;font-weight:400 !important;font-size:.95rem}
 .servicio-cta-alt a{color:var(--primario);font-weight:700}
-
-/* Submenú de "En qué puedo ayudarte" */
-.menu .has-sub{position:relative}
-.menu .has-sub>a::after{content:"";display:inline-block;width:.38em;height:.38em;margin-left:.45em;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-.2em) rotate(45deg)}
-.submenu{list-style:none;margin:0;padding:.5rem 0;position:absolute;top:100%;left:-1rem;min-width:220px;background:var(--fondo);border:1px solid var(--borde);border-radius:10px;box-shadow:0 12px 30px rgba(62,47,37,.12);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .2s ease,transform .2s ease,visibility .2s;z-index:200}
-.submenu a{display:block;padding:.55rem 1rem;background:none}
-.submenu a:hover{background:var(--claro)}
-.has-sub:hover>.submenu,.has-sub:focus-within>.submenu{opacity:1;visibility:visible;transform:none}
-@media (max-width: 900px){
-  .menu .has-sub>a::after{display:none}
-  .submenu{position:static;opacity:1;visibility:visible;transform:none;border:0;box-shadow:none;padding:0 0 .6rem 1rem;min-width:0;background:none}
-  .menu .submenu li{border-bottom:0;padding-top:0}
-  .menu .submenu a{padding:.45rem 0;font-size:1rem;color:var(--primario)}
-}
