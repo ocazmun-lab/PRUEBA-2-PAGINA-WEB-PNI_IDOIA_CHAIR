@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+{% include analytics.html %}
+  <title>{{ page.meta_title }}</title>
+  <meta name="description" content="{{ page.meta_description }}">
+  <meta name="author" content="{{ site.autora.nombre }}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.meta_title }}">
+  <meta property="og:description" content="{{ page.meta_description }}">
+  <meta property="og:image" content="{{ page.image | default: '/img/og-image.jpg' | absolute_url }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.meta_title }}">
+  <meta name="twitter:description" content="{{ page.meta_description }}">
+  <meta name="twitter:image" content="{{ page.image | default: '/img/og-image.jpg' | absolute_url }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "{{ '/' | absolute_url }}"},
+          {"@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": "{{ page.url | absolute_url }}"}
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "{{ page.url | absolute_url }}#servicio",
+        "name": {{ page.title | jsonify }},
+        "serviceType": {{ page.service_type | jsonify }},
+        "description": {{ page.meta_description | jsonify }},
+        "url": "{{ page.url | absolute_url }}",
+        "provider": {"@id": "{{ '/' | absolute_url }}#consulta"},
+        "areaServed": [
+          {"@type": "City", "name": "Zaragoza"},
+          {"@type": "Country", "name": "España"}
+        ],
+        "availableChannel": [
+          {"@type": "ServiceChannel", "name": "Consulta online"},
+          {"@type": "ServiceChannel", "name": "Consulta a domicilio en Zaragoza y alrededores"}
+        ],
+        "offers": {"@type": "Offer", "name": "Primera consulta de PNI (60-90 min)", "price": "90", "priceCurrency": "EUR"}
+      }{% if page.faqs %},
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {% for item in page.faqs %}{
+            "@type": "Question",
+            "name": {{ item.q | jsonify }},
+            "acceptedAnswer": {"@type": "Answer", "text": {{ item.a | jsonify }}}
+          }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ]
+      }{% endif %}
+    ]
+  }
+  </script>
+{% include head.html %}
+</head>
+<body>
+{% include nav-home.html %}
+
+<a href="https://wa.me/34604811712" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<main class="blog-post servicio">
+  <nav class="breadcrumb" aria-label="Migas de pan">
+    <a href="{{ '/' | relative_url }}">Inicio</a> ›
+    <span>{{ page.title }}</span>
+  </nav>
+
+  <article class="container">
+    <p class="post-category">Consulta de PNI en Zaragoza y online</p>
+    <h1>{{ page.h1 | default: page.title }}</h1>
+
+    <div class="post-content">
+      {{ content }}
+    </div>
+
+    {% if page.faqs %}
+    <section class="servicio-faq" aria-labelledby="servicio-faq-titulo">
+      <h2 id="servicio-faq-titulo">Preguntas frecuentes</h2>
+      {% for item in page.faqs %}
+      <h3>{{ item.q }}</h3>
+      <p>{{ item.a }}</p>
+      {% endfor %}
+    </section>
+    {% endif %}
+
+    <aside class="post-author" aria-label="Sobre la autora">
+      <img src="{{ site.autora.foto | relative_url }}" alt="{{ site.autora.nombre }}" width="96" height="96" loading="lazy" decoding="async">
+      <div>
+        <p class="post-author-name">{{ site.autora.nombre }}</p>
+        <p class="post-author-role">{{ site.autora.cargo }}</p>
+        <p class="post-author-bio">Paso consulta de PNI online y a domicilio en Zaragoza. <a href="{{ '/#sobre-mi' | relative_url }}">Más sobre mí</a></p>
+      </div>
+    </aside>
+
+    <div class="post-cta">
+      <p>Primera consulta: 60-90 minutos, 90 €. Online o a domicilio en Zaragoza.</p>
+      <a href="{{ '/#contacto' | relative_url }}" class="btn">Reserva tu consulta</a>
+      <p class="servicio-cta-alt">o escríbeme por <a href="https://wa.me/34604811712" target="_blank" rel="noopener">WhatsApp</a> al 604 811 712</p>
+    </div>
+  </article>
+
+  {% assign relacionados = site.posts | where: "category", page.blog_category %}
+  {% if relacionados.size > 0 %}
+  <section class="section related-posts" aria-label="Artículos relacionados">
+    <h2>Artículos del blog sobre este tema</h2>
+    <div class="blog-grid">
+      {% for post in relacionados limit:3 %}
+      <article class="blog-card">
+        <a href="{{ post.url | relative_url }}">
+          {% if post.image %}<img src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: post.title }}" width="1200" height="800" loading="lazy" decoding="async">{% endif %}
+          <div class="blog-card-body">
+            <span class="blog-card-category">{{ post.category }}</span>
+            <h3>{{ post.title }}</h3>
+          </div>
+        </a>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+</main>
+
+{% include footer.html %}
+{% include scripts.html %}
+</body>
+</html>
