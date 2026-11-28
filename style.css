@@ -847,3 +847,4 @@ footer .footer-inner p a{color:inherit}
 .servicio-faq{padding-left:0;padding-right:0}
 .servicio-cta-alt{margin:.8rem 0 0;font-weight:400 !important;font-size:.95rem}
 .servicio-cta-alt a{color:var(--primario);font-weight:700}
+.footer-servicios{margin:.4rem 0 .8rem;padding-bottom:.8rem;border-bottom:1px solid rgba(255,255,255,.25)}
