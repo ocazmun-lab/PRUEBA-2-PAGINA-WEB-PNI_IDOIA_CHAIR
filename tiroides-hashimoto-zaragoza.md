@@ -13,22 +13,22 @@ faqs:
   - q: "¿Tengo que quitar el gluten?"
     a: "Depende de ti. Lo valoramos según tus síntomas, sin quitar alimentos porque sí."
   - q: "¿Tengo que traer analíticas?"
-    a: "No es obligatorio. Si tienes analíticas de tiroides, las reviso contigo, pero trabajo sobre todo a partir de tus síntomas."
+    a: "Normalmente no. Trabajo sobre todo a partir de tus síntomas, y solo te pediría alguna si la viera necesaria. Si ya tienes analíticas de tiroides, las reviso contigo."
 ---
 
 Si tienes Hashimoto, hipotiroidismo, Graves o hipertiroidismo y quieres trabajar lo que tu tratamiento médico no cubre, aquí te cuento cómo lo hago.
 
 ## Qué trato
 
-- Tiroiditis de Hashimoto
-- Hipotiroidismo
-- Hipertiroidismo y enfermedad de Graves
+- Hipotiroidismo e hipertiroidismo
+- Enfermedad de Hashimoto
+- Enfermedad de Graves
 
 ## Cómo lo trabajo
 
 Hashimoto y Graves son enfermedades autoinmunes, así que miro también tu sistema inmune, tu intestino, tu descanso y el estrés que llevas. Todo eso influye en cómo te encuentras, además de la tiroides.
 
-Parto de tus síntomas y de tu forma de vivir, y con eso hago un plan solo para ti, compatible con el tratamiento de tu endocrino. No suelo pedir pruebas. Si ya tienes analíticas, las revisamos en consulta.
+Parto de tus síntomas y de tu forma de vivir, y con eso hago un plan solo para ti, compatible con el tratamiento de tu endocrino. Habitualmente no pido pruebas, salvo que lo vea necesario en tu caso. Si ya tienes analíticas, las revisamos en consulta.
 
 ## La consulta
 

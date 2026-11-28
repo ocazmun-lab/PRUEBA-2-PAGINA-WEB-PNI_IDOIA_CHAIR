@@ -1,15 +1,15 @@
 ---
 layout: servicio
 title: "Salud digestiva con PNI en Zaragoza"
-h1: "Hinchazón, SIBO y colon irritable: consulta de PNI en Zaragoza"
-meta_title: "SIBO, hinchazón y colon irritable: PNI en Zaragoza | Idoia Chair"
-meta_description: "Consulta de PNI en Zaragoza y online para hinchazón abdominal, SIBO, colon irritable, reflujo y Helicobacter. Primera consulta de 60-90 min, 90 €."
+h1: "Hinchazón, SIBO y digestiones pesadas: consulta de PNI en Zaragoza"
+meta_title: "SIBO, hinchazón y reflujo: PNI en Zaragoza | Idoia Chair"
+meta_description: "Consulta de PNI en Zaragoza y online para hinchazón abdominal, SIBO, reflujo, gastritis y Helicobacter. Primera consulta de 60-90 min, 90 €."
 permalink: /salud-digestiva-zaragoza/
 service_type: "Psiconeuroinmunología para problemas digestivos"
 blog_category: Digestivo
 faqs:
   - q: "¿Tengo que hacerme pruebas antes de venir?"
-    a: "No. Trabajo a partir de tus síntomas y de cómo vives. Si ya tienes un test de aliento, una analítica o informes de digestivo, tráelos y los reviso contigo."
+    a: "Normalmente no. Trabajo a partir de tus síntomas y de cómo vives, y solo te pediría alguna si la viera necesaria. Si ya tienes un test de aliento, una analítica o informes de digestivo, tráelos y los reviso contigo."
   - q: "¿Me vas a quitar muchos alimentos?"
     a: "Depende de tu caso. No hay una dieta igual para todo el mundo con la tripa hinchada, y una dieta muy estricta mantenida mucho tiempo tampoco le sienta bien a tu microbiota."
   - q: "¿La consulta sustituye a mi médico de digestivo?"
@@ -20,21 +20,26 @@ Si tienes la tripa hinchada, gases, digestiones pesadas, reflujo o vas al baño 
 
 ## Qué trato
 
-- Hinchazón abdominal y gases
-- SIBO y sobrecrecimiento de hongos
-- Colon irritable (SII)
-- Reflujo, acidez y digestiones lentas
-- Gastritis y Helicobacter pylori
-- Estreñimiento o diarrea
-- Disbiosis después de antibióticos o de una gastroenteritis
+- Acidez o reflujo
+- Digestiones lentas y pesadas
+- Alteraciones de la microbiota
+- Gastritis
+- Helicobacter pylori
+- Disbiosis
+- SIBO
+- Parásitos
+- Abdomen hinchado
+- Estreñimiento
+- Diarrea
+- Gases
 
 ## Cómo lo trabajo
 
-Me baso en tus síntomas, no en un protocolo. Dos personas con el mismo diagnóstico de SIBO o de colon irritable pueden necesitar planes muy distintos, porque comen distinto, duermen distinto y viven situaciones distintas.
+Me baso en tus síntomas, no en un protocolo. Dos personas con el mismo diagnóstico de SIBO pueden necesitar planes muy distintos, porque comen distinto, duermen distinto y viven situaciones distintas.
 
 En digestivo miro más allá de la comida. El estrés cambia cómo se mueve tu intestino, dormir mal altera tu microbiota y un antibiótico de hace años puede seguir pesando. Por eso en consulta te pregunto por todo eso.
 
-No suelo pedir pruebas. Si ya tienes alguna, la revisamos en consulta.
+Habitualmente no pido pruebas, salvo que lo vea necesario en tu caso. Si ya tienes alguna, la revisamos en consulta.
 
 ## La consulta
 
