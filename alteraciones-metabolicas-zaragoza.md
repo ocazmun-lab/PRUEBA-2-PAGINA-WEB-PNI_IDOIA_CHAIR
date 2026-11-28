@@ -8,10 +8,10 @@ permalink: /alteraciones-metabolicas-zaragoza/
 service_type: "Psiconeuroinmunología para alteraciones metabólicas"
 blog_category: Inmune
 faqs:
-  - q: "¿Tengo que dejar la medicación del colesterol?"
-    a: "No. Tu medicación la lleva tu médico y no la toco. Lo que trabajamos en consulta va en paralelo."
-  - q: "¿Tengo que traer analíticas?"
-    a: "Normalmente no hace falta, aunque si ya tienes una analítica reciente me ayuda a ver tu caso. Solo te pediría alguna si la viera necesaria."
+  - q: "¿Qué es la inflamación de bajo grado?"
+    a: "Es una inflamación leve que se mantiene en el tiempo. No duele como un golpe ni da fiebre como una infección, pero puede estar detrás del cansancio, de algunos dolores y de problemas metabólicos."
+  - q: "¿Es una dieta para adelgazar?"
+    a: "No. El objetivo es que tu metabolismo funcione mejor. Si te sobra peso, puede que cambie, pero no es lo que guía el plan."
 ---
 
 Si te han dicho que tienes el colesterol alto, notas que tu cuerpo está siempre "inflamado" o sientes que tu metabolismo ya no responde como antes, esta página es para ti.

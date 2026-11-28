@@ -8,12 +8,12 @@ permalink: /salud-digestiva-zaragoza/
 service_type: "Psiconeuroinmunología para problemas digestivos"
 blog_category: Digestivo
 faqs:
-  - q: "¿Tengo que hacerme pruebas antes de venir?"
-    a: "Normalmente no. Trabajo a partir de tus síntomas y de cómo vives, y solo te pediría alguna si la viera necesaria. Si ya tienes un test de aliento, una analítica o informes de digestivo, tráelos y los reviso contigo."
   - q: "¿Me vas a quitar muchos alimentos?"
     a: "Depende de tu caso. No hay una dieta igual para todo el mundo con la tripa hinchada, y una dieta muy estricta mantenida mucho tiempo tampoco le sienta bien a tu microbiota."
-  - q: "¿La consulta sustituye a mi médico de digestivo?"
-    a: "No. Trabajo en paralelo a tu médico. Si veo algún síntoma que necesita una valoración médica, te lo digo."
+  - q: "Ya me he tratado el SIBO y ha vuelto, ¿tiene sentido venir?"
+    a: "Sí. Cuando el SIBO vuelve suele haber algo detrás que no se ha trabajado, como la forma en que se mueve tu intestino, el estrés o la alimentación. Eso es lo que miramos en consulta."
+  - q: "¿Tengo que hacerme pruebas antes de venir?"
+    a: "Normalmente no. Trabajo a partir de tus síntomas y de cómo vives, y solo te pediría alguna si la viera necesaria. Si ya tienes un test de aliento, una analítica o informes de digestivo, tráelos y los reviso contigo."
 ---
 
 Si tienes la tripa hinchada, gases, digestiones pesadas, reflujo o vas al baño cuando quiere tu intestino y no tú, esta es la parte de mi consulta que más te interesa.

@@ -8,12 +8,12 @@ permalink: /tiroides-hashimoto-zaragoza/
 service_type: "Psiconeuroinmunología para alteraciones de tiroides"
 blog_category: Hormonal
 faqs:
+  - q: "Mi analítica sale bien pero sigo cansada, ¿tiene sentido venir?"
+    a: "Sí. Que la TSH esté en rango no quiere decir que te encuentres bien. En consulta miramos qué más puede estar influyendo en cómo te sientes."
   - q: "¿Tengo que dejar mi medicación de tiroides?"
     a: "No. Tu medicación la lleva tu endocrino y no la toco. Lo que hacemos en consulta va en paralelo."
   - q: "¿Tengo que quitar el gluten?"
     a: "Depende de ti. Lo valoramos según tus síntomas, sin quitar alimentos porque sí."
-  - q: "¿Tengo que traer analíticas?"
-    a: "Normalmente no. Trabajo sobre todo a partir de tus síntomas, y solo te pediría alguna si la viera necesaria. Si ya tienes analíticas de tiroides, las reviso contigo."
 ---
 
 Si tienes Hashimoto, hipotiroidismo, Graves o hipertiroidismo y quieres trabajar lo que tu tratamiento médico no cubre, aquí te cuento cómo lo hago.

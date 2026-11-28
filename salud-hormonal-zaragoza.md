@@ -8,10 +8,10 @@ permalink: /salud-hormonal-zaragoza/
 service_type: "Psiconeuroinmunología para desórdenes hormonales"
 blog_category: Hormonal
 faqs:
+  - q: "¿Necesito tener un diagnóstico para venir?"
+    a: "No. Puedes venir con un diagnóstico de SOP o solo con síntomas: reglas que duelen mucho, ciclos irregulares o cambios de ánimo antes de la regla."
   - q: "¿Puedo venir si tomo anticonceptivos?"
     a: "Sí. Los tengo en cuenta, y la decisión de tomarlos o dejarlos es tuya y de tu ginecóloga."
-  - q: "¿Necesito una analítica hormonal?"
-    a: "Normalmente no. Me baso en tus síntomas y en tu ciclo, y solo te pediría una si la viera necesaria. Si tienes analíticas recientes, tráelas y las reviso."
 ---
 
 Si la regla te duele hasta dejarte en el sofá, tus ciclos van a su aire, te han diagnosticado SOP o estás entrando en la perimenopausia, esta página es para ti.

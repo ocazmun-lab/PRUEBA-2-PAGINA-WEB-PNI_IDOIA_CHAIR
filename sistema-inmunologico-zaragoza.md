@@ -8,10 +8,10 @@ permalink: /sistema-inmunologico-zaragoza/
 service_type: "Psiconeuroinmunología para el sistema inmunológico"
 blog_category: Inmune
 faqs:
-  - q: "¿Tengo que hacerme pruebas antes de venir?"
-    a: "Normalmente no. Trabajo a partir de tus síntomas y de cómo vives, y solo te pediría alguna si la viera necesaria. Si ya tienes analíticas o informes, tráelos y los reviso contigo."
-  - q: "¿La consulta sustituye a mi médico o a mi alergólogo?"
-    a: "No. Trabajo en paralelo a tu médico y no toco la medicación que te haya pautado."
+  - q: "¿Qué tiene que ver el intestino con las defensas?"
+    a: "Mucho. Gran parte del sistema inmune está en la pared del intestino, así que cómo está tu intestino influye en cómo te defiendes."
+  - q: "¿Por qué me resfrío más que la gente de mi alrededor?"
+    a: "Pueden influir muchas cosas: el descanso, el estrés, la alimentación o cómo está tu intestino. En consulta vemos cuáles pesan más en tu caso."
 ---
 
 Si encadenas un resfriado con otro, tienes alergias que cada año van a más o una dermatitis que no termina de irse, esta parte de mi consulta es para ti.
