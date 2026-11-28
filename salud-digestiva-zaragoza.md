@@ -10,9 +10,9 @@ blog_category: Digestivo
 faqs:
   - q: "¿Me vas a quitar muchos alimentos?"
     a: "Depende de tu caso. No hay una dieta igual para todo el mundo con la tripa hinchada, y una dieta muy estricta mantenida mucho tiempo tampoco le sienta bien a tu microbiota."
-  - q: "Ya me he tratado el SIBO y ha vuelto, ¿tiene sentido venir?"
+  - q: "Ya me he tratado el SIBO y ha vuelto, ¿tiene sentido pedir cita?"
     a: "Sí. Cuando el SIBO vuelve suele haber algo detrás que no se ha trabajado, como la forma en que se mueve tu intestino, el estrés o la alimentación. Eso es lo que miramos en consulta."
-  - q: "¿Tengo que hacerme pruebas antes de venir?"
+  - q: "¿Tengo que hacerme pruebas antes de la primera consulta?"
     a: "Normalmente no. Trabajo a partir de tus síntomas y de cómo vives, y solo te pediría alguna si la viera necesaria. Si ya tienes un test de aliento, una analítica o informes de digestivo, tráelos y los reviso contigo."
 ---
 

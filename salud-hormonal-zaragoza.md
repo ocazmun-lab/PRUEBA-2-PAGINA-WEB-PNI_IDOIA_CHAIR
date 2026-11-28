@@ -8,8 +8,8 @@ permalink: /salud-hormonal-zaragoza/
 service_type: "Psiconeuroinmunología para desórdenes hormonales"
 blog_category: Hormonal
 faqs:
-  - q: "¿Necesito tener un diagnóstico para venir?"
-    a: "No. Puedes venir con un diagnóstico de SOP o solo con síntomas: reglas que duelen mucho, ciclos irregulares o cambios de ánimo antes de la regla."
+  - q: "¿Necesito un diagnóstico para pedir cita?"
+    a: "No. Puedes pedir cita con un diagnóstico de SOP o solo con síntomas: reglas que duelen mucho, ciclos irregulares o cambios de ánimo antes de la regla."
   - q: "¿Puedo venir si tomo anticonceptivos?"
     a: "Sí. Los tengo en cuenta, y la decisión de tomarlos o dejarlos es tuya y de tu ginecóloga."
 ---

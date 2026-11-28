@@ -8,7 +8,7 @@ permalink: /tiroides-hashimoto-zaragoza/
 service_type: "Psiconeuroinmunología para alteraciones de tiroides"
 blog_category: Hormonal
 faqs:
-  - q: "Mi analítica sale bien pero sigo cansada, ¿tiene sentido venir?"
+  - q: "Mi analítica sale bien pero sigo cansada, ¿me puede ayudar la PNI?"
     a: "Sí. Que la TSH esté en rango no quiere decir que te encuentres bien. En consulta miramos qué más puede estar influyendo en cómo te sientes."
   - q: "¿Tengo que dejar mi medicación de tiroides?"
     a: "No. Tu medicación la lleva tu endocrino y no la toco. Lo que hacemos en consulta va en paralelo."

@@ -10,7 +10,7 @@ faqs:
   - q: "¿Esto sustituye a la fisioterapia o a la rehabilitación?"
     a: "No. Es un apoyo que va en paralelo a tu rehabilitación y a lo que te haya indicado tu médico o traumatólogo."
   - q: "¿Cuándo puedo empezar?"
-    a: "Puedes venir antes de una cirugía programada o en cualquier momento de la recuperación. Lo hablamos según tu caso."
+    a: "Puedes empezar antes de una cirugía programada o en cualquier momento de la recuperación. Lo hablamos según tu caso."
 ---
 
 Si te vas a operar, estás recuperándote de una cirugía o tienes una lesión que tarda en curar, la PNI puede ser un apoyo para tu recuperación.
