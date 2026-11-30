@@ -16,7 +16,7 @@ tags:
   - PNI
 meta_title: 'Test de intolerancias: cuáles sirven | Idoia Chair'
 meta_description: 'Por qué los test de IgG no diagnostican intolerancias, qué pruebas sí sirven y por qué aparecen desde la PNI: lactosa, fructosa y trigo.'
-published: false
+published: true
 ---
 
 Después de estas fiestas mucha gente se nota hinchada, con gases o con la tripa revuelta, y piensa que algo le ha sentado mal. Y bastantes acaban haciéndose un test de intolerancias.
