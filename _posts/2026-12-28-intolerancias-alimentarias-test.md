@@ -3,8 +3,8 @@ title: 'Test de intolerancias: por qué no te dicen lo que crees'
 excerpt: Alergia, intolerancia y celiaquía son cosas distintas. Qué pruebas sirven, por qué aparecen las intolerancias desde la PNI y por qué no conviene quitar alimentos a ciegas.
 date: 2026-12-28 08:00:00 +01:00
 slug: intolerancias-alimentarias-test
-image: ''
-image_alt: ''
+image: /img/blog/intolerancias-alimentarias-test-pni.jpg
+image_alt: Dibujo del aparato digestivo rodeado de leche, trigo, huevos, cacahuetes, frutos secos y soja, con pan y un tubo de análisis de sangre
 category: Digestivo
 tags:
   - intolerancias
