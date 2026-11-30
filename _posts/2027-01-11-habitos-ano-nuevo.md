@@ -1,7 +1,7 @@
 ---
 title: "Por qué abandonas los propósitos en febrero (y cómo crear hábitos que se quedan)"
 excerpt: "Un hábito no tarda 21 días en formarse. Cómo crear hábitos de salud que duren, sin dietas de castigo ni cambios imposibles."
-date: 2027-01-04 08:00:00 +01:00
+date: 2027-01-11 08:00:00 +01:00
 slug: "habitos-ano-nuevo"
 category: "Consulta y método"
 tags: ["hábitos", "año nuevo", "propósitos", "salud", "PNI"]
