@@ -37,7 +37,7 @@ El riesgo es quitar alimentos que no te hacen daño, comer cada vez peor, empobr
 Desde la Psiconeuroinmunología, cuando algo te sienta mal me pregunto por qué. Muchas veces lo que falla de fondo está en el intestino, y el alimento solo lo destapa. Tres casos que veo a menudo:
 
 - **La lactosa después de una gastroenteritis.** La enzima que digiere la lactosa está en la pared del intestino delgado. Si esa pared se daña, por una infección o por una celiaquía sin diagnosticar, fabrica menos enzima y la leche empieza a sentarte mal. Cuando el intestino se recupera, muchas veces la vuelves a tolerar.
-- **La fructosa y el SIBO.** Si hay demasiadas bacterias en el intestino delgado, fermentan la fructosa antes de tiempo y te dan gases e hinchazón. Muchas personas con la prueba de fructosa alterada tienen en realidad un SIBO, y al tratarlo la fructosa deja de dar guerra.
+- **La fructosa y el SIBO.** La fructosa está en la fruta, la miel, el azúcar y muchos productos endulzados, y se absorbe en el intestino delgado. Si ahí hay demasiadas bacterias, la fermentan antes de que te dé tiempo a absorberla, y eso da gases e hinchazón. Por eso a muchas personas con SIBO les sale positiva la prueba de la fructosa, aunque el problema de fondo no sea la fructosa. Al tratar el SIBO, muchas veces la fruta vuelve a sentar bien.
 - **El trigo, sin ser el gluten.** Muchas personas que no son celíacas y notan que el pan les sienta mal reaccionan a los fructanos, unos azúcares del trigo que también están en la cebolla y el ajo. Al quitar el gluten quitas el trigo, y por eso mejoras, aunque el gluten no fuera el problema.
 
 ## Qué pruebas sí sirven
