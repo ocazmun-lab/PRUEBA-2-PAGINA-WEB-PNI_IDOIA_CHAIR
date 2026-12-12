@@ -24,7 +24,7 @@ Cuando la microbiota del intestino se desequilibra o la pared intestinal se vuel
 
 Además, por el intestino entran los nutrientes que tu piel necesita para repararse, como el zinc, la vitamina D o el omega-3. Si la absorción falla, la piel lo nota.
 
-## Lo que sabemos
+## Qué pasa en cada caso
 
 ### ¿Influye lo que comes en el acné?
 
@@ -77,7 +77,7 @@ Sí, con una erupción muy concreta que se llama dermatitis herpetiforme. A vece
 
 Cuando vienes por la piel, miro también tu digestión, lo que comes, cómo descansas, tu ciclo menstrual y, si hace falta, tus analíticas. Muchas veces, lo que ves en la piel empieza en la tripa.
 
-Trabajo en paralelo con tu dermatólogo, porque hay problemas de piel que necesitan su diagnóstico y su tratamiento.
+Trabajo en paralelo con tu dermatólogo, porque hay problemas de piel que necesitan su diagnóstico y su tratamiento. Trabajo online y a domicilio en Zaragoza y alrededores.
 
 Si el acné viene con reglas irregulares o con más vello del que te gustaría, conviene descartar un síndrome de ovario poliquístico. Te lo cuento en [este artículo sobre el SOP](/blog/pni-y-sop/). Si lo que más te suena es la tripa, empieza por [qué es el SIBO](/blog/sibo-que-es-sintomas/).
 

@@ -16,13 +16,13 @@ Parecen síntomas sueltos, y muchas veces tienen algo en común: una **inflamaci
 
 ## La inflamación que cura y la que se queda
 
-Cuando te cortas o te resfrías, tu sistema inmune pone en marcha una inflamación aguda: la zona se pone roja, caliente e hinchada. Es intensa, dura poco y te defiende. Es necesaria.
+Cuando te cortas o te resfrías, tu sistema inmune pone en marcha una inflamación aguda. Manda defensas a la zona, llega más sangre y por eso se pone roja, caliente e hinchada. Es intensa, dura unos días y, cuando el problema está resuelto, el propio cuerpo la apaga. Es necesaria.
 
-Los problemas empiezan cuando la inflamación no se apaga del todo. Se queda encendida a un nivel bajo, sin síntomas claros, durante meses o años. Es la **inflamación crónica de bajo grado**.
+Los problemas empiezan cuando algo sigue dando la señal de alarma día tras día y la inflamación no llega a apagarse del todo. Se queda encendida a un nivel bajo, sin síntomas claros, durante meses o años. Es la **inflamación crónica de bajo grado**. Como no duele ni se ve, puedes tenerla mucho tiempo sin saberlo.
 
 ## Por qué importa
 
-Se relaciona con muchas de las enfermedades más frecuentes: diabetes tipo 2, enfermedad cardiovascular, hígado graso y algunas enfermedades autoinmunes y neurodegenerativas.
+Esa inflamación de fondo va desgastando poco a poco los tejidos y cambia cómo funcionan las células. Por eso se relaciona con muchas de las enfermedades más frecuentes: diabetes tipo 2, enfermedad cardiovascular, hígado graso y algunas enfermedades autoinmunes y neurodegenerativas.
 
 Antes de llegar ahí, suele dar señales más pequeñas.
 
@@ -36,36 +36,42 @@ No hay un síntoma que la confirme, pero estas pistas son frecuentes:
 - Piel reactiva o brotes que van y vienen.
 - Más grasa en la tripa.
 
-En una analítica, un valor que puede orientar es la proteína C reactiva ultrasensible (PCR-us).
+En una analítica, un valor que puede orientar es la proteína C reactiva ultrasensible (PCR-us). Por debajo de 1 mg/L se considera baja, entre 1 y 3, intermedia, y por encima de 3, alta. Un resfriado o una infección la disparan, así que conviene medirla cuando estás bien. Si sale por encima de 10, lo normal es repetirla pasadas unas semanas.
 
 ## Qué la alimenta
 
-- Dormir poco o mal.
-- Pasar muchas horas sentada.
-- La grasa de la tripa, que fabrica sustancias inflamatorias.
-- Comer muchos ultraprocesados y poca verdura y fibra.
-- Un intestino alterado, que deja pasar más señales inflamatorias al resto del cuerpo.
-- El estrés mantenido también suma.
+- **La grasa de la tripa.** La grasa que rodea los órganos funciona como una pequeña fábrica de sustancias inflamatorias, como la interleucina 6, que pasan a la sangre y llegan a todo el cuerpo. Por eso importa más dónde se acumula la grasa que lo que marca la báscula.
+- **Un intestino alterado.** Cuando la microbiota se desequilibra y la pared del intestino se vuelve más permeable, pasan a la sangre restos de bacterias. El sistema inmune los detecta como una amenaza y reacciona. Es una inflamación pequeña, pero constante.
+- **Dormir poco o mal.** Cuando duermes poco o te despiertas mucho durante semanas, los marcadores de inflamación de la sangre suben.
+- **Pasar muchas horas sentada.** El músculo parado deja de fabricar las sustancias que frenan la inflamación, y además se acumula más grasa en la tripa.
+- **Comer muchos ultraprocesados y poca verdura y fibra.** Le quitas a tu microbiota su alimento y le das a tu cuerpo más azúcar y grasas de mala calidad.
+- **El estrés mantenido** también suma.
+
+Lo habitual es que se junten varias a la vez.
 
 ## Qué ayuda a apagarla
 
-- Moverte con regularidad. Cada vez que el músculo trabaja, libera sustancias que bajan la inflamación.
-- Dormir lo suficiente.
-- Comer comida de verdad: verdura y fruta variadas, frutos secos, aceite de oliva virgen extra y proteína de calidad.
-- Tomar pescado azul, rico en omega-3, que ayuda a cerrar la inflamación.
-- Cuidar tu microbiota, como te cuento en [este artículo](/blog/microbiota-como-cuidarla/).
+- **Moverte con regularidad.** Cada vez que el músculo trabaja, libera unas sustancias que bajan la inflamación en todo el cuerpo. Además, ayuda a reducir la grasa de la tripa. No hace falta machacarse: caminar a diario y algo de fuerza dos o tres veces por semana ya se nota.
+- **Dormir lo suficiente**, y a horas parecidas.
+- **Comer comida de verdad:** verdura y fruta variadas, frutos secos, aceite de oliva virgen extra y proteína de calidad.
+- **Tomar pescado azul.** Su omega-3 es la materia prima de unas sustancias que ayudan a cerrar la inflamación cuando ya no hace falta. Sardinas, caballa o salmón, dos o tres veces por semana.
+- **Cuidar tu microbiota.** Cuando tus bacterias fermentan la fibra, fabrican sustancias que cuidan la pared del intestino y calman al sistema inmune. Te lo cuento en [este artículo](/blog/microbiota-como-cuidarla/).
 
 ## Qué miro en consulta
 
 En consulta busco qué mantiene encendida la inflamación en tu caso: cómo duermes, cómo comes, cuánto te mueves, cómo haces la digestión y, si hace falta, tus analíticas. Cada persona tiene su propia mezcla, y el plan se hace a partir de la tuya.
+
+Trabajo online y a domicilio en Zaragoza y alrededores.
 
 👉 [**Reserva tu primera consulta**](/#contacto)
 
 ## Referencias
 
 - Furman D et al. Chronic inflammation in the etiology of disease across the life span. *Nat Med*. 2019;25(12):1822-1832. doi:10.1038/s41591-019-0675-0
+- Pearson TA et al. Markers of inflammation and cardiovascular disease: application to clinical and public health practice. A statement for healthcare professionals from the CDC and the AHA. *Circulation*. 2003;107(3):499-511.
+- Fontana L, Eagon JC, Trujillo ME, Scherer PE, Klein S. Visceral fat adipokine secretion is associated with systemic inflammation in obese humans. *Diabetes*. 2007;56(4):1010-1013.
+- Cani PD et al. Metabolic endotoxemia initiates obesity and insulin resistance. *Diabetes*. 2007;56(7):1761-1772.
 - Irwin MR, Olmstead R, Carroll JE. Sleep Disturbance, Sleep Duration, and Inflammation: A Systematic Review and Meta-Analysis of Cohort Studies and Experimental Sleep Deprivation. *Biol Psychiatry*. 2016;80(1):40-52.
 - Gleeson M et al. The anti-inflammatory effects of exercise: mechanisms and implications for the prevention and treatment of disease. *Nat Rev Immunol*. 2011;11(9):607-615.
 - Calder PC. Omega-3 fatty acids and inflammatory processes. *Nutrients*. 2010;2(3):355-374.
-
-
+- Makki K, Deehan EC, Walter J, Bäckhed F. The Impact of Dietary Fiber on Gut Microbiota in Host Health and Disease. *Cell Host Microbe*. 2018;23(6):705-715.
