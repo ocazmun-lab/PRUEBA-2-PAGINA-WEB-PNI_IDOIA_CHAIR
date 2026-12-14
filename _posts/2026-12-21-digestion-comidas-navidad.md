@@ -86,6 +86,6 @@ Nada de "compensar" con ayunos o dietas de castigo. Vuelve a lo de siempre: comi
 
 ## Cuándo consultar
 
-Si la hinchazón, el ardor o la pesadez te acompañan casi todo el año, fuera de las fiestas, merece la pena mirar qué hay detrás. En consulta miro tu digestión junto con tus horarios, tu sueño, lo que comes y cómo vas al baño, y adapto los cambios a ti. Trabajo online y a domicilio en Zaragoza y alrededores.
+Si la hinchazón, el ardor o la pesadez te acompañan casi todo el año, fuera de las fiestas, merece la pena mirar qué hay detrás. En consulta miro tu digestión junto con tus horarios, tu sueño, lo que comes y cómo vas al baño, y adapto los cambios a ti.
 
 👉 **[Reserva tu primera consulta](/#contacto)**

@@ -72,8 +72,6 @@ No quites alimentos a ciegas ni durante mucho tiempo. Cada alimento que retiras 
 
 En consulta repaso tu historia digestiva, cuándo aparecen los síntomas y con qué. También miro cómo está tu intestino, porque cuando mejora la base muchas veces vuelves a tolerar alimentos que te sentaban mal. Si hace falta retirar algo, es durante un tiempo y con un plan, y después lo volvemos a introducir.
 
-Trabajo online y a domicilio en Zaragoza y alrededores.
-
 👉 **[Reserva tu primera consulta](/#contacto)**
 
 ## Referencias
