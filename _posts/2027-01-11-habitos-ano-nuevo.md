@@ -4,7 +4,7 @@ excerpt: Un hábito no tarda 21 días en formarse. Por qué los cambios radicale
 date: 2027-01-11 08:00:00 +01:00
 slug: habitos-ano-nuevo
 image: /img/blog/habitos-propositos-ano-nuevo-pni.jpg
-image_alt: Lista arrugada de propósitos junto a un calendario de febrero con el 28 marcado, cubos de madera con alimentación, movimiento, descanso y estrés, y una libreta con hábitos que se quedan
+image_alt: Lista arrugada de propósitos junto a un calendario de febrero con el 28 marcado, cubos de madera con alimentación, movimiento, descanso y menos excesos, una cinta métrica y una libreta con hábitos que se quedan
 category: Consulta y método
 tags:
   - hábitos
