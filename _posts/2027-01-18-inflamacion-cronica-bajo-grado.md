@@ -1,14 +1,19 @@
 ---
-title: "Inflamación de bajo grado: el fuego silencioso que está detrás de muchos síntomas"
-excerpt: "No duele ni se ve, y se relaciona con el cansancio, la digestión, el dolor y muchas enfermedades crónicas. Qué es, qué la alimenta y qué la apaga."
+title: 'Inflamación de bajo grado: el fuego silencioso que está detrás de muchos síntomas'
+excerpt: No duele ni se ve, y se relaciona con el cansancio, la digestión, el dolor y muchas enfermedades crónicas. Qué es, qué la alimenta y qué la apaga.
 date: 2027-01-18 08:00:00 +01:00
-slug: "inflamacion-cronica-bajo-grado"
-image: "/img/blog/inflamacion-cronica-bajo-grado-pni.jpg"
-image_alt: "Mujer cansada con la mano en la tripa y el intestino inflamado, rodeada de lo que alimenta la inflamación (dormir poco, estar sentada, ultraprocesados), lo que la apaga (caminar, pescado, fruta, frutos secos, agua) y un medidor de PCR ultrasensible"
-category: "Inmune"
-tags: ["inflamación", "inflamación crónica", "sistema inmune", "hábitos", "PNI"]
-meta_title: "Inflamación de bajo grado: qué la apaga | Idoia Chair"
-meta_description: "Qué es la inflamación crónica de bajo grado, cómo puede notarse, qué la mantiene encendida y qué hábitos ayudan a apagarla."
+slug: inflamacion-cronica-bajo-grado
+image: /img/blog/inflamacion-cronica-bajo-grado-pni.jpg
+image_alt: Mujer cansada con la mano en la tripa y el intestino inflamado, rodeada de lo que alimenta la inflamación (dormir poco, estar sentada, ultraprocesados), lo que la apaga (caminar, pescado, fruta, frutos secos, agua) y un medidor de PCR ultrasensible
+category: Inmune
+tags:
+  - inflamación
+  - inflamación crónica
+  - sistema inmune
+  - hábitos
+  - PNI
+meta_title: 'Inflamación de bajo grado: qué la apaga | Idoia Chair'
+meta_description: Qué es la inflamación crónica de bajo grado, cómo puede notarse, qué la mantiene encendida y qué hábitos ayudan a apagarla.
 published: false
 ---
 
@@ -63,17 +68,15 @@ Lo habitual es que se junten varias a la vez.
 
 En consulta busco qué mantiene encendida la inflamación en tu caso: cómo duermes, cómo comes, cuánto te mueves, cómo haces la digestión y, si hace falta, tus analíticas. Cada persona tiene su propia mezcla, y el plan se hace a partir de la tuya.
 
-Trabajo online y a domicilio en Zaragoza y alrededores.
-
-👉 [**Reserva tu primera consulta**](/#contacto)
+👉 **[Reserva tu primera consulta](/#contacto)**
 
 ## Referencias
 
-- Furman D et al. Chronic inflammation in the etiology of disease across the life span. *Nat Med*. 2019;25(12):1822-1832. doi:10.1038/s41591-019-0675-0
-- Pearson TA et al. Markers of inflammation and cardiovascular disease: application to clinical and public health practice. A statement for healthcare professionals from the CDC and the AHA. *Circulation*. 2003;107(3):499-511.
-- Fontana L, Eagon JC, Trujillo ME, Scherer PE, Klein S. Visceral fat adipokine secretion is associated with systemic inflammation in obese humans. *Diabetes*. 2007;56(4):1010-1013.
-- Cani PD et al. Metabolic endotoxemia initiates obesity and insulin resistance. *Diabetes*. 2007;56(7):1761-1772.
-- Irwin MR, Olmstead R, Carroll JE. Sleep Disturbance, Sleep Duration, and Inflammation: A Systematic Review and Meta-Analysis of Cohort Studies and Experimental Sleep Deprivation. *Biol Psychiatry*. 2016;80(1):40-52.
-- Gleeson M et al. The anti-inflammatory effects of exercise: mechanisms and implications for the prevention and treatment of disease. *Nat Rev Immunol*. 2011;11(9):607-615.
-- Calder PC. Omega-3 fatty acids and inflammatory processes. *Nutrients*. 2010;2(3):355-374.
-- Makki K, Deehan EC, Walter J, Bäckhed F. The Impact of Dietary Fiber on Gut Microbiota in Host Health and Disease. *Cell Host Microbe*. 2018;23(6):705-715.
+- Furman D et al. Chronic inflammation in the etiology of disease across the life span. _Nat Med_. 2019;25(12):1822-1832. doi:10.1038/s41591-019-0675-0
+- Pearson TA et al. Markers of inflammation and cardiovascular disease: application to clinical and public health practice. A statement for healthcare professionals from the CDC and the AHA. _Circulation_. 2003;107(3):499-511.
+- Fontana L, Eagon JC, Trujillo ME, Scherer PE, Klein S. Visceral fat adipokine secretion is associated with systemic inflammation in obese humans. _Diabetes_. 2007;56(4):1010-1013.
+- Cani PD et al. Metabolic endotoxemia initiates obesity and insulin resistance. _Diabetes_. 2007;56(7):1761-1772.
+- Irwin MR, Olmstead R, Carroll JE. Sleep Disturbance, Sleep Duration, and Inflammation: A Systematic Review and Meta-Analysis of Cohort Studies and Experimental Sleep Deprivation. _Biol Psychiatry_. 2016;80(1):40-52.
+- Gleeson M et al. The anti-inflammatory effects of exercise: mechanisms and implications for the prevention and treatment of disease. _Nat Rev Immunol_. 2011;11(9):607-615.
+- Calder PC. Omega-3 fatty acids and inflammatory processes. _Nutrients_. 2010;2(3):355-374.
+- Makki K, Deehan EC, Walter J, Bäckhed F. The Impact of Dietary Fiber on Gut Microbiota in Host Health and Disease. _Cell Host Microbe_. 2018;23(6):705-715.
