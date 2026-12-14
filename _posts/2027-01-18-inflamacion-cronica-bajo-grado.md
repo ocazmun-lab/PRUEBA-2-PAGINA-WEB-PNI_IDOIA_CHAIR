@@ -14,7 +14,7 @@ tags:
   - PNI
 meta_title: 'Inflamación de bajo grado: qué la apaga | Idoia Chair'
 meta_description: Qué es la inflamación crónica de bajo grado, cómo puede notarse, qué la mantiene encendida y qué hábitos ayudan a apagarla.
-published: false
+published: true
 ---
 
 Te cansas aunque descanses. Te duele todo un poco, sin un motivo claro. La tripa va a su aire, la piel no termina de estar bien… y en la analítica, todo normal.
