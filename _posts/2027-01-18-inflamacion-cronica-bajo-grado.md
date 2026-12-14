@@ -3,6 +3,8 @@ title: "Inflamación de bajo grado: el fuego silencioso que está detrás de muc
 excerpt: "No duele ni se ve, y se relaciona con el cansancio, la digestión, el dolor y muchas enfermedades crónicas. Qué es, qué la alimenta y qué la apaga."
 date: 2027-01-18 08:00:00 +01:00
 slug: "inflamacion-cronica-bajo-grado"
+image: "/img/blog/inflamacion-cronica-bajo-grado-pni.jpg"
+image_alt: "Mujer cansada con la mano en la tripa y el intestino inflamado, rodeada de lo que alimenta la inflamación (dormir poco, estar sentada, ultraprocesados), lo que la apaga (caminar, pescado, fruta, frutos secos, agua) y un medidor de PCR ultrasensible"
 category: "Inmune"
 tags: ["inflamación", "inflamación crónica", "sistema inmune", "hábitos", "PNI"]
 meta_title: "Inflamación de bajo grado: qué la apaga | Idoia Chair"
