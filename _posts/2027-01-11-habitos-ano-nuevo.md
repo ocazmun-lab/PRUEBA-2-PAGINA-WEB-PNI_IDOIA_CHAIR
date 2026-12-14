@@ -14,7 +14,7 @@ tags:
   - PNI
 meta_title: Cómo crear hábitos que duren | Idoia Chair
 meta_description: Por qué los propósitos de año nuevo se abandonan en febrero y cómo crear hábitos de salud que se queden, empezando muy pequeño y de uno en uno.
-published: false
+published: true
 ---
 
 1 de enero: este año sí. Dieta estricta, gimnasio cinco días a la semana, cero dulce. Febrero: todo ha vuelto a ser como antes… y encima con la sensación de haber fallado.
