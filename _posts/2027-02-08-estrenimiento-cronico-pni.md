@@ -4,7 +4,7 @@ excerpt: "Cómo saber si es estreñimiento, qué dicen tus heces según la escal
 date: 2027-02-08 08:00:00 +01:00
 slug: "estrenimiento-cronico-pni"
 image: "/img/blog/estrenimiento-cronico-pni.jpg"
-image_alt: "Hidratación y estreñimiento crónico, enfoque PNI"
+image_alt: "Vaso y botella de agua sobre una mesa al sol"
 category: "Digestivo"
 tags: ["estreñimiento", "digestivo", "microbiota", "suelo pélvico", "PNI"]
 meta_title: "Estreñimiento: más allá de la fibra | Idoia Chair"
@@ -38,12 +38,14 @@ Fijarte en el tipo durante unas semanas te da mucha información, y en consulta 
 
 ## Por qué pasa
 
-- Poca fibra o poca agua.
-- Moverte poco a lo largo del día.
-- Aguantarte las ganas: vas con prisa, no te da tiempo por la mañana o no quieres ir al baño fuera de casa.
-- Viajes y cambios de rutina.
-- Un suelo pélvico que no se relaja bien.
-- Una tiroides lenta o algunos suplementos, como el hierro.
+En el intestino grueso se absorbe el agua de las heces. Cuanto más tiempo pasan ahí, más agua pierden y más duras y secas salen. Casi todo lo que estriñe tiene que ver con eso: algo hace que el intestino vaya más lento o que las heces se queden esperando.
+
+- **Poca fibra o poca agua.** La fibra retiene agua y da volumen a las heces, y ese volumen es lo que empuja al intestino a moverse. Con poca fibra, las heces son pequeñas y avanzan despacio.
+- **Moverte poco a lo largo del día.** Caminar y moverte también mueve el intestino. Muchas horas sentada lo frenan.
+- **Aguantarte las ganas.** Vas con prisa, no te da tiempo por la mañana o no quieres ir al baño fuera de casa. Si lo haces a menudo, el recto se acostumbra a estar lleno y el aviso de ir al baño se nota cada vez menos.
+- **Viajes y cambios de rutina.** El intestino tiene su propio horario, y cuando cambian tus comidas, tu sueño y tu baño, se desordena.
+- **Un suelo pélvico que no se relaja bien.** Te lo explico más abajo.
+- **Una tiroides lenta o algunos suplementos, como el hierro.** Cuando la tiroides va lenta, el intestino también.
 
 ## Mito 1: "bebe más agua"
 
@@ -69,7 +71,11 @@ Un taburete bajo los pies al sentarte en el váter te deja en una postura más p
 
 ## Lo que añade la PNI: todo influye en tu ritmo
 
-Que el intestino se mueva depende de muchas cosas: el sistema nervioso que lo coordina, la microbiota, lo que comes, cuánto te mueves y hasta tus horarios. Por eso, desde la PNI, miro a la persona entera, más allá de la fibra.
+Que el intestino se mueva depende de muchas cosas: el sistema nervioso que lo coordina, la microbiota, lo que comes, cuánto te mueves y hasta tus horarios. Por eso, desde la PNI, miro a la persona entera, más allá de la fibra. Dos ejemplos:
+
+**Tus bacterias también marcan el ritmo.** Algunos microorganismos del intestino fabrican metano, un gas que frena el movimiento del intestino. En las personas que tienen muchos, el intestino suele ir más lento. Se ve con una prueba del aliento, la misma que se usa para el [SIBO](/blog/sibo-que-es-sintomas/), y cambia la forma de tratarlo.
+
+**El intestino tiene su horario.** Por la mañana, al levantarte y sobre todo después de desayunar, el intestino grueso hace sus movimientos más fuertes del día. Si ese rato vas con prisas y no te sientas en el baño, pierdes el mejor momento. Desayunar con calma y dejarte unos minutos después ayuda mucho.
 
 ## Qué puede ayudar
 
@@ -102,6 +108,9 @@ Si el estreñimiento viene con gases o hinchazón y sospechas de un desequilibri
 - Cryan JF et al. The Microbiota-Gut-Brain Axis. *Physiol Rev*. 2019;99(4):1877-2013. doi:10.1152/physrev.00018.2018
 - Mearin F et al. Bowel Disorders. *Gastroenterology*. 2016;150(6):1393-1407. (Criterios de Roma IV)
 - Lewis SJ, Heaton KW. Stool form scale as a useful guide to intestinal transit time. *Scand J Gastroenterol*. 1997;32(9):920-924.
-- Gearry R et al. Ensayo aleatorizado multicéntrico internacional: 2 kiwis verdes al día frente a psyllium en estreñimiento funcional y colon irritable con estreñimiento. *Am J Gastroenterol*. 2023.
+- Gearry R et al. Consumption of 2 Green Kiwifruits Daily Improves Constipation and Abdominal Comfort: Results of an International Multicenter Randomized Controlled Trial. *Am J Gastroenterol*. 2023;118(6):1058-1068.
+- Bharucha AE, Pemberton JH, Locke GR 3rd. American Gastroenterological Association technical review on constipation. *Gastroenterology*. 2013;144(1):218-238.
+- Pimentel M et al. Methane, a gas produced by enteric bacteria, slows intestinal transit and augments small intestinal contractile activity. *Am J Physiol Gastrointest Liver Physiol*. 2006;290(6):G1089-G1095.
+- Attaluri A, Jackson M, Valestin J, Rao SSC. Methanogenic flora is associated with altered colonic transit but not stool characteristics in constipation without IBS. *Am J Gastroenterol*. 2010;105(6):1407-1411.
 
 
