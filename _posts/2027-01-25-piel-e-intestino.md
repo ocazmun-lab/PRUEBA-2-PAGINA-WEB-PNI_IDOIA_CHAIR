@@ -66,12 +66,12 @@ Sí, con una erupción muy concreta que se llama dermatitis herpetiforme. A vece
 
 ## Lo que puedes hacer
 
-- Cambia la bollería, los cereales azucarados y el pan blanco por fruta, frutos secos o un pan de verdad.
-- Cuida tu microbiota con verdura variada y algún fermentado, como el yogur natural o el kéfir.
-- Come pescado azul dos o tres veces por semana: sardinas, caballa, salmón.
-- Duerme bien: cuando duermes mal, tu piel se recupera peor.
-- No quites el gluten ni los lácteos por tu cuenta. Primero, las pruebas adecuadas.
-- Apunta cuándo empeora tu piel y qué ha pasado esos días.
+- **Cambia la bollería, los cereales azucarados y el pan blanco** por fruta, frutos secos o un pan de verdad. Así la glucosa sube más despacio, tu cuerpo fabrica menos insulina y la piel produce menos grasa. Dale unos meses antes de juzgar el resultado.
+- **Cuida tu microbiota con verdura variada y algún fermentado**, como el yogur natural o el kéfir. Una microbiota más variada mantiene más sana la pared del intestino, pasan menos sustancias a la sangre y el sistema inmune está más tranquilo. Te lo cuento en [cómo cuidar tu microbiota](/blog/microbiota-como-cuidarla/).
+- **Come pescado azul dos o tres veces por semana:** sardinas, caballa, salmón. Su omega-3 ayuda a apagar la inflamación, y eso se nota sobre todo en los granitos rojos e hinchados.
+- **Duerme bien.** Mientras duermes, la piel se repara y recupera su barrera. Cuando duermes mal, se recupera peor, y en la piel atópica el picor y el mal sueño se alimentan el uno al otro.
+- **No quites el gluten ni los lácteos por tu cuenta.** Si sospechas una celiaquía, la prueba solo sale bien si sigues comiendo gluten. Y quitar alimentos sin motivo le resta variedad a tu microbiota.
+- **Apunta cuándo empeora tu piel** y qué ha pasado esos días: qué has comido, cómo has dormido, en qué momento del ciclo estabas. En unas semanas suelen aparecer patrones que a simple vista no se ven.
 
 ## Qué miro en consulta
 
@@ -89,6 +89,7 @@ Si el acné viene con reglas irregulares o con más vello del que te gustaría, 
 - Smith RN et al. A low-glycemic-load diet improves symptoms in acne vulgaris patients: a randomized controlled trial. *Am J Clin Nutr*. 2007;86(1):107-115.
 - Aghasi M et al. Dairy intake and acne development: A meta-analysis of observational studies. *Clin Nutr*. 2019;38(3):1067-1075.
 - Parodi A et al. Small intestinal bacterial overgrowth in rosacea: clinical effectiveness of its eradication. *Clin Gastroenterol Hepatol*. 2008;6(7):759-764.
+- Wastyk HC et al. Gut-microbiota-targeted diets modulate human immune status. *Cell*. 2021;184(16):4137-4153.
 - Oyetakin-White P et al. Does poor sleep quality affect skin ageing? _Clin Exp Dermatol_. 2015;40(1):17-22.
 - Teede HJ et al. Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome. _J Clin Endocrinol Metab_. 2023;108(10):2447-2469.
 - Jung JY et al. Effect of dietary supplementation with omega-3 fatty acid and gamma-linolenic acid on acne vulgaris: a randomised, double-blind, controlled trial. *Acta Derm Venereol*. 2014;94(5):521-525. doi:10.2340/00015555-1802
