@@ -62,6 +62,7 @@ Lo habitual es que se junten varias a la vez.
 - **Dormir lo suficiente**, y a horas parecidas.
 - **Comer comida de verdad:** verdura y fruta variadas, frutos secos, aceite de oliva virgen extra y proteína de calidad.
 - **Tomar pescado azul.** Su omega-3 es la materia prima de unas sustancias que ayudan a cerrar la inflamación cuando ya no hace falta. Sardinas, caballa o salmón, dos o tres veces por semana.
+- **Si no llegas con el pescado, un suplemento de omega-3.** Tomarlo de forma continuada baja los marcadores de inflamación, sobre todo la interleucina 6, y el efecto se nota a partir de unos meses. No vale cualquiera, sea en cápsulas o líquido. Mira en la etiqueta cuánto EPA y DHA lleva cada dosis (por cápsula o por cucharadita), y no solo «1000 mg de aceite de pescado», porque a veces la mitad es relleno. Que no lleve aceites refinados de girasol o de soja, y que sea de calidad, que no esté oxidado ni lleve metales pesados. Si no comes pescado, los hay de aceite de algas. Tómalo con una comida que tenga algo de grasa. La cantidad la ajusto en consulta a cada persona, sobre todo si tomas anticoagulantes o has tenido arritmias, porque a dosis altas sube el riesgo de fibrilación auricular.
 - **Cuidar tu microbiota.** Cuando tus bacterias fermentan la fibra, fabrican sustancias que cuidan la pared del intestino y calman al sistema inmune. Te lo cuento en [este artículo](/blog/microbiota-como-cuidarla/).
 
 ## Qué miro en consulta
@@ -79,4 +80,8 @@ En consulta busco qué mantiene encendida la inflamación en tu caso: cómo duer
 - Irwin MR, Olmstead R, Carroll JE. Sleep Disturbance, Sleep Duration, and Inflammation: A Systematic Review and Meta-Analysis of Cohort Studies and Experimental Sleep Deprivation. _Biol Psychiatry_. 2016;80(1):40-52.
 - Gleeson M et al. The anti-inflammatory effects of exercise: mechanisms and implications for the prevention and treatment of disease. _Nat Rev Immunol_. 2011;11(9):607-615.
 - Calder PC. Omega-3 fatty acids and inflammatory processes. _Nutrients_. 2010;2(3):355-374.
+- Li K, Huang T, Zheng J, Wu K, Li D. Effect of marine-derived n-3 polyunsaturated fatty acids on C-reactive protein, interleukin 6 and tumor necrosis factor α: a meta-analysis. _PLoS One_. 2014;9(2):e88103.
+- Kavyani Z et al. Efficacy of the omega-3 fatty acids supplementation on inflammatory biomarkers: an umbrella meta-analysis. _Int Immunopharmacol_. 2022;111:109104.
+- Gencer B et al. Effect of long-term marine omega-3 fatty acids supplementation on the risk of atrial fibrillation in randomized controlled trials of cardiovascular outcomes: a systematic review and meta-analysis. _Circulation_. 2021;144(25):1981-1990.
+- EFSA Panel on Dietetic Products, Nutrition and Allergies. Scientific Opinion on the Tolerable Upper Intake Level of eicosapentaenoic acid (EPA), docosahexaenoic acid (DHA) and docosapentaenoic acid (DPA). _EFSA Journal_. 2012;10(7):2815.
 - Makki K, Deehan EC, Walter J, Bäckhed F. The Impact of Dietary Fiber on Gut Microbiota in Host Health and Disease. _Cell Host Microbe_. 2018;23(6):705-715.
