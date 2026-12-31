@@ -9,3 +9,4 @@ canvas{width:100%;height:210px;background:#fff;border:2px dashed #a6a366;border-
 button,.b{min-height:50px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:10px 18px;font:700 17px system-ui,sans-serif;cursor:pointer;text-align:center;text-decoration:none;display:block}.pri{background:var(--acc);color:#fff;border-color:var(--acc)}button:disabled{opacity:.6}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}.er{color:#9b2415;font-weight:700}.er:empty{display:none}.s{color:#6b6440;font-size:15px}
 .b{display:grid;place-items:center}
+[hidden]{display:none!important}
