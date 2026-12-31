@@ -15,8 +15,8 @@ La historia clínica, al menos cinco años desde que termina cada proceso de ate
 
 # Quién puede verlos
 La consulta. No se venden ni se ceden a nadie, salvo obligación legal. La asesoría fiscal, si la hay, recibe solo los datos de facturación.
-Las fichas se guardan cifradas en servidores de Anthropic y la contraseña la tiene solo la consulta. Esos servidores pueden estar fuera del Espacio Económico Europeo, también en Estados Unidos. La política de privacidad de Anthropic prevé para esas transferencias decisiones de adecuación y cláusulas contractuales tipo de la Comisión Europea.
-Si envías documentos por WhatsApp, pasan por ese servicio, que es de Meta. Puedes pedir firmar en persona o enviarlos por correo.
+Las fichas se guardan cifradas y la contraseña la tiene solo la consulta. Para alojarlas, y para el correo y la mensajería, se usan proveedores que pueden guardar datos fuera del Espacio Económico Europeo. Esas transferencias se rigen por las garantías que exige el RGPD, como las decisiones de adecuación o las cláusulas contractuales tipo de la Comisión Europea. Puedes pedir información sobre los proveedores y sus garantías escribiendo a {correo}.
+Si envías documentos por WhatsApp, pasan por ese servicio. Puedes pedir firmar en persona o enviarlos por correo.
 
 # Tus derechos
 Puedes pedir el acceso a tus datos, su rectificación, supresión, limitación o portabilidad, oponerte a su uso y retirar tu consentimiento cuando quieras, escribiendo a {correo}. Retirarlo no afecta a lo hecho antes. Si crees que no se han respetado tus derechos, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es; calle Jorge Juan 6, 28001 Madrid).
