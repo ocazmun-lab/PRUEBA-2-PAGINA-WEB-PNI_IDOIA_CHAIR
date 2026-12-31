@@ -25,7 +25,7 @@ Si te pasa, la fuerza de voluntad tiene poco que ver. Detrás de los antojos de 
 
 ## 1. Dormir poco cambia lo que te apetece
 
-Después de una noche sin dormir, las zonas del cerebro que frenan los impulsos están menos activas y te apetecen más los alimentos más calóricos. Lo curioso es que no tienes más hambre. Te apetecen otras cosas.
+Después de una noche sin dormir, las zonas del cerebro que frenan los impulsos están menos activas y te apetecen más los alimentos más calóricos. Además, cuando duermes poco cambian las hormonas que regulan el apetito, y al día siguiente es fácil que tengas más hambre.
 
 Te pasa si los días que duermes mal el cajón de las galletas te llama más.
 
@@ -33,7 +33,7 @@ Te pasa si los días que duermes mal el cajón de las galletas te llama más.
 
 Unas galletas, unas tostadas de pan blanco o unos cereales azucarados se digieren rápido y te dejan con hambre enseguida.
 
-Con un desayuno con más proteína, por ejemplo huevos, **picas menos dulce por la tarde y por la noche** que si tomas cereales o no desayunas.
+La proteína sacia más. Con un desayuno que la lleve, por ejemplo huevos, **llegas a la tarde con menos hambre** y por la noche picas menos cosas grasas que si no desayunas.
 
 Te pasa si desayunas solo café con algo dulce, o directamente no desayunas.
 
@@ -49,7 +49,7 @@ Te pasa si el antojo llega 2 o 3 horas después de comer, con cansancio o de mal
 
 Cuando la base de lo que comes son ultraprocesados, acabas comiendo unas 500 kilocalorías más al día que con comida de verdad, y sin darte cuenta.
 
-Están pensados para que sea fácil comer mucho y rápido. Cuantos más hay en tu día a día, más te los pide el cuerpo.
+Están pensados para que sea fácil comer mucho y rápido.
 
 Te pasa si en tu despensa hay más paquetes que comida de verdad.
 
@@ -73,8 +73,7 @@ Si además notas que la energía no te llega, lee [qué hay detrás del cansanci
 ## Referencias
 
 - Greer SM, Goldstein AN, Walker MP. The impact of sleep deprivation on food desire in the human brain. *Nat Commun*. 2013;4:2259. doi:10.1038/ncomms3259
+- Spiegel K, Tasali E, Penev P, Van Cauter E. Brief communication: Sleep curtailment in healthy young men is associated with decreased leptin levels, elevated ghrelin levels, and increased hunger and appetite. *Ann Intern Med*. 2004;141(11):846-850.
 - Leidy HJ, Ortinau LC, Douglas SM, Hoertel HA. Beneficial effects of a higher-protein breakfast on the appetitive, hormonal, and neural signals controlling energy intake regulation in overweight/obese, "breakfast-skipping," late-adolescent girls. *Am J Clin Nutr*. 2013;97(4):677-688. doi:10.3945/ajcn.112.053116
 - Wyatt P, Berry SE, Finlayson G, et al. Postprandial glycaemic dips predict appetite and energy intake in healthy individuals. *Nat Metab*. 2021;3(4):523-529. doi:10.1038/s42255-021-00383-x
 - Hall KD, Ayuketah A, Brychta R, et al. Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake. *Cell Metab*. 2019;30(1):67-77. doi:10.1016/j.cmet.2019.05.008
-
-

@@ -40,13 +40,15 @@ Aquí entran varias piezas, y casi nunca es solo una.
 
 **La contaminación.** En las ciudades, el humo de los coches irrita la nariz y hace que el polen sea más agresivo. Por eso hay personas que lo pasan peor en la ciudad que en el campo, aunque en el campo haya más polen.
 
-**Las épocas de mucha carga.** Los días de más tensión los síntomas suelen empeorar.
-
 ## Cuando la fruta también pica
 
 Algunas personas con alergia al polen notan que les pica la boca o la garganta al comer ciertas frutas o verduras crudas, como la manzana, el melocotón o el kiwi. Pasa porque esos alimentos tienen proteínas muy parecidas a las del polen, y el sistema inmune las confunde.
 
-Suele ser leve y a menudo desaparece si la fruta está cocinada. Si te pasa, apúntalo: es una pista más de cómo está reaccionando tu cuerpo.
+Muchas veces es leve, se queda en la boca y desaparece si la fruta está cocinada.
+
+Con el melocotón hay que ir con más cuidado. Aquí es frecuente la alergia a una proteína que tiene sobre todo en la piel, que aguanta la cocción y que se parece a la de otras frutas y frutos secos. Puede dar reacciones fuertes.
+
+Si te salen ronchas, se te hinchan los labios o la cara, vomitas, te mareas o te pasa también con la fruta cocinada, **deja de tomarla y pide cita con un alergólogo**. Si te cuesta respirar, llama al 112.
 
 ## Lo que puedes hacer esta primavera
 
@@ -56,11 +58,12 @@ Suele ser leve y a menudo desaparece si la fruta está cocinada. Si te pasa, ap�
 - Usa gafas de sol cuando salgas.
 - No tiendas la ropa fuera los días de más polen.
 - Cuida tu microbiota: muchos vegetales distintos, fruta y verdura de temporada y algún fermentado.
-- Duerme bien. Con poco sueño, el sistema inmune está más reactivo.
+- Duerme bien. Mientras duermes, el sistema inmune se regula.
 
 ## Qué miro en consulta
 
 Cuando alguien me cuenta que cada primavera lo pasa fatal, miro cómo está su intestino, cómo come, cómo duerme, si tiene otras reacciones como piel atópica o tripa sensible, y cómo están algunos nutrientes en la analítica. La alergia es una respuesta del sistema inmune, y el sistema inmune no funciona aislado del resto del cuerpo.
+
 👉 [**Reserva tu primera consulta**](/#contacto)
 
 ## Referencias
@@ -69,5 +72,6 @@ Cuando alguien me cuenta que cada primavera lo pasa fatal, miro cómo está su i
 - Hanski I et al. Environmental biodiversity, human microbiota, and allergy are interrelated. *Proc Natl Acad Sci USA*. 2012;109(21):8334-8339.
 - D'Amato G et al. Climate change and air pollution: effects on pollen allergy and other allergic respiratory diseases. *Allergo J Int*. 2014;23(1):17-23.
 - Hermelingmeier KE et al. Nasal irrigation as an adjunctive treatment in allergic rhinitis: a systematic review and meta-analysis. *Am J Rhinol Allergy*. 2012;26(5):e119-e125.
-- Patterson AM et al. Perceived stress predicts allergy flares. *Ann Allergy Asthma Immunol*. 2014;112(4):317-321.
+- Besedovsky L, Lange T, Haack M. The Sleep-Immune Crosstalk in Health and Disease. *Physiol Rev*. 2019;99(3):1325-1380.
+- Skypala IJ et al. Non-specific lipid-transfer proteins: Allergen structure and function, cross-reactivity, sensitization, and epidemiology. *Clin Transl Allergy*. 2021;11(3):e12010.
 - Carlson G, Coop C. Pollen food allergy syndrome (PFAS): A review of current available literature. *Ann Allergy Asthma Immunol*. 2019;123(4):359-365.

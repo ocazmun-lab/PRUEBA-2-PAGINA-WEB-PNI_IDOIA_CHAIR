@@ -4,7 +4,7 @@ excerpt: "Si dudas entre un enfoque y otro, te cuento de dónde viene cada uno, 
 date: 2027-02-15 08:00:00 +01:00
 slug: "pni-vs-nutricion-funcional"
 image: "/img/blog/pni-vs-nutricion-funcional.jpg"
-image_alt: "Comparativa entre PNI y nutrición funcional"
+image_alt: "Mano con un bolígrafo sobre una libreta con una receta, junto a una cesta de verduras"
 category: "Consulta y método"
 tags: ["PNI", "nutrición funcional", "salud integrativa"]
 meta_title: "PNI y nutrición funcional: diferencias | Idoia Chair"
@@ -18,9 +18,11 @@ Se parecen, pero son distintas. Te cuento de dónde viene cada una y qué aporta
 
 ## De dónde viene la PNI
 
-La Psiconeuroinmunología nace de la investigación. Uno de sus experimentos de partida se publicó en 1975: Robert Ader y Nicholas Cohen vieron en animales que el sistema inmune podía "aprender" asociándolo a un sabor. Es decir, que el cerebro y el sistema inmune estaban conectados, algo que hasta entonces no se aceptaba.
+La Psiconeuroinmunología nace en un laboratorio, a mediados de los años 70. A unas ratas les daban agua con sacarina y, a la vez, un fármaco que bajaba las defensas. Más adelante les dieron solo la sacarina, sin el fármaco, y sus defensas volvieron a bajar.
 
-Desde entonces, la PNI estudia cómo se comunican la mente, el sistema nervioso, las hormonas y el sistema inmune, y cómo eso afecta a la salud. Hoy tiene sus propias revistas científicas, y la PNI clínica lleva ese conocimiento a la consulta.
+El cerebro había aprendido a asociar aquel sabor dulce con la bajada de defensas, y el sistema inmune le hacía caso. Hasta entonces se pensaba que cada uno iba por su lado.
+
+Desde entonces, la PNI estudia cómo se comunican la mente, el sistema nervioso, las hormonas y el sistema inmune, y cómo eso afecta a la salud. La PNI clínica lleva ese conocimiento a la consulta.
 
 ## De dónde viene la nutrición funcional
 
@@ -34,7 +36,11 @@ Las dos buscan la causa de los síntomas y miran a la persona en conjunto. Dan m
 
 La diferencia está en el foco. En la PNI, la alimentación pesa lo mismo que el sistema nervioso, el sistema inmune y lo que vives.
 
-Lo verás en muchos de mis artículos: tu intestino depende de lo que comes, y también del sueño, del movimiento, de tus hormonas y de tu sistema inmune. Por eso **puedes comer perfecto y seguir con síntomas** si no se tiene en cuenta el resto. En consulta miro también cómo duermes, cómo te mueves, cómo es tu ciclo y qué dicen tus analíticas.
+Lo verás en muchos de mis artículos: tu intestino depende de lo que comes, y también del sueño, del movimiento, de tus hormonas y de tu sistema inmune. Por eso **puedes comer perfecto y seguir con síntomas** si no se tiene en cuenta el resto.
+
+Te pongo un ejemplo. Llevas meses cuidando lo que comes y la hinchazón va por semanas. Repasas el plato y no encuentras nada distinto. Lo que cambió fue el descanso: esas semanas dormiste mal, y después de una mala noche la tripa duele y molesta más, aunque hayas comido lo mismo. Si solo revisas la lista de alimentos, acabas quitando cosas que no tenían la culpa.
+
+Por eso en consulta miro también cómo duermes, cómo te mueves, cómo es tu ciclo y qué dicen tus analíticas.
 
 ## Cómo elegir según tu caso
 
@@ -46,7 +52,9 @@ Muchas veces se complementan. Lo importante es que el profesional mire el conjun
 
 ## Cómo trabajo yo
 
-En mi consulta, la alimentación es una pieza más. Miro cómo se hablan tu intestino, tus hormonas, tu sistema inmune y tu descanso, y busco la raíz de lo que te pasa. También tengo muy presente el cuerpo: el diafragma, la musculatura abdominal, la postura y el movimiento.
+En mi consulta, la alimentación es una pieza más. Empiezo por tu historia: cuándo empezó todo, qué has probado y cómo se hablan tu intestino, tus hormonas, tu sistema inmune y tu descanso. Con eso busco la raíz de lo que te pasa. También miro el cuerpo: cómo respiras, cómo te mueves y cómo está tu musculatura abdominal.
+
+Después hacemos un plan por pasos, con pocos cambios cada vez, y en el seguimiento lo vamos ajustando según cómo respondes.
 
 Si quieres saber cómo es una consulta conmigo, puedes leer [cómo funciona la consulta de PNI online](/blog/consulta-pni-online/), o empezar por [¿qué es la Psiconeuroinmunología?](/blog/que-es-la-pni/).
 
@@ -55,6 +63,7 @@ Si quieres saber cómo es una consulta conmigo, puedes leer [cómo funciona la c
 ## Referencias
 
 - Ader R, Cohen N. Behaviorally conditioned immunosuppression. *Psychosom Med*. 1975;37(4):333-340.
+- Patel A et al. Effects of disturbed sleep on gastrointestinal and somatic pain symptoms in irritable bowel syndrome. *Aliment Pharmacol Ther*. 2016;44(3):246-258. doi:10.1111/apt.13677
+- Cryan JF et al. The Microbiota-Gut-Brain Axis. *Physiol Rev*. 2019;99(4):1877-2013. doi:10.1152/physrev.00018.2018
+- Bland J. Functional Medicine: An Operating System for Integrative Medicine. *Integr Med (Encinitas)*. 2015;14(5):18-20.
 - Institute for Functional Medicine. What is Functional Medicine? [Enlace](https://www.ifm.org/functional-medicine/)
-
-

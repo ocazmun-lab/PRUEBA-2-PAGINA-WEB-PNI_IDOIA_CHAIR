@@ -40,13 +40,15 @@ Te pasa si antes podías apuntar en el calendario cuándo te venía, y ahora ya 
 
 ## 2. Sofocos y sudores nocturnos
 
-Son de los síntomas más conocidos, y no siempre duran poco. Cuando son frecuentes, pueden durar bastantes años, muchas veces desde antes de la última regla.
+Tu cerebro tiene una especie de termostato. En esta etapa, con los cambios de los estrógenos, se vuelve más sensible: una subida mínima de temperatura basta para que el cuerpo reaccione como si tuvieras muchísimo calor. Manda sangre a la piel, te pones roja y sudas.
+
+Cuando los sofocos son frecuentes duran de media algo más de 7 años, y muchas veces empiezan antes de la última regla.
 
 Te pasa si te despiertas con calor, destapada, o tienes que cambiarte de ropa por la noche.
 
 ## 3. El sueño se resiente
 
-Dormir peor es muy frecuente en esta etapa, sobre todo despertarse de madrugada y no volver a coger el sueño. En algunas mujeres llega a ser un insomnio que les afecta en el día a día. Y dormir mal se nota en la energía, en el ánimo y en las ganas de dulce.
+Dormir peor es muy frecuente en esta etapa, sobre todo despertarse de madrugada y no volver a coger el sueño. En algunas mujeres llega a ser un insomnio que les afecta en el día a día. Y dormir mal se nota en la energía, en el ánimo y en las [ganas de dulce](/blog/antojos-de-dulce/).
 
 Te pasa si antes dormías del tirón y ahora te despiertas casi todas las noches.
 
@@ -83,7 +85,6 @@ Si te cuesta descansar, te puede interesar [por qué te cuesta dormirte o te des
 
 - Harlow SD, Gass M, Hall JE, et al. Executive summary of the Stages of Reproductive Aging Workshop + 10: addressing the unfinished agenda of staging reproductive aging. *Menopause*. 2012;19(4):387-395. doi:10.1097/gme.0b013e31824d8f40
 - Avis NE, Crawford SL, Greendale G, et al. Duration of Menopausal Vasomotor Symptoms Over the Menopause Transition. *JAMA Intern Med*. 2015;175(4):531-539. doi:10.1001/jamainternmed.2014.8063
+- Freedman RR. Menopausal hot flashes: mechanisms, endocrinology, treatment. *J Steroid Biochem Mol Biol*. 2014;142:115-120.
 - Baker FC, de Zambotti M, Colrain IM, Bei B. Sleep problems during the menopausal transition: prevalence, impact, and management challenges. *Nat Sci Sleep*. 2018;10:73-95. doi:10.2147/NSS.S125807
 - Wang Z, Zan X, Li Y, et al. Comparative efficacy different resistance training protocols on bone mineral density in postmenopausal women: A systematic review and network meta-analysis. *Front Physiol*. 2023;14:1105303. doi:10.3389/fphys.2023.1105303
-
-
