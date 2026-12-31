@@ -25,6 +25,11 @@ defaults:
     values:
       layout: "post"
       permalink: /blog/:slug/
+  # Página donde firman los pacientes: fuera del mapa del sitio
+  - scope:
+      path: "firmar"
+    values:
+      sitemap: false
 
 exclude:
   - Gemfile
