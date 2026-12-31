@@ -1,5 +1,5 @@
 ---
-title: "Dolor de cabeza y migraña: lo que tu intestino y tus hábitos tienen que ver"
+title: "Dolor de cabeza y migraña: qué tienen que ver tu intestino y tus hábitos"
 excerpt: "Te despiertas con la cabeza a punto de estallar, otra vez. Qué desencadena el dolor de cabeza y la migraña, por qué se relaciona con la regla y el intestino, y qué puedes cambiar en tu día a día."
 date: 2027-05-10 08:00:00 +02:00
 slug: "dolor-de-cabeza-migrana"
@@ -24,6 +24,12 @@ La **migraña** es otra cosa. Suele doler en un lado, late, empeora al moverte y
 
 Las dos se pueden dar en la misma persona, y en las dos ayudan muchos de los mismos cambios.
 
+## Qué pasa en tu cabeza durante una migraña
+
+El cerebro filtra todo el rato lo que le llega: la luz, el ruido, los olores, el movimiento. En una crisis ese filtro falla, y lo que otro día ni notas se vuelve insoportable.
+
+A la vez se activan los nervios que recogen la sensibilidad de la cara y de las membranas que rodean el cerebro. Sueltan sustancias que inflaman la zona y ensanchan los vasos, y por eso el dolor late. Muchas personas notan el aviso horas antes: bostezos, cansancio, antojos o el cuello rígido.
+
 ## Qué la desencadena
 
 El cerebro de las personas con migraña es más sensible a los cambios. Por eso los desencadenantes casi siempre tienen que ver con eso: algo que cambia de golpe.
@@ -40,7 +46,7 @@ Casi nunca es uno solo. Una noche corta, un desayuno saltado y la regla a punto 
 
 ## Lo que tiene que ver tu intestino
 
-Intestino y cerebro se hablan todo el rato, en los dos sentidos. Las personas con migraña tienen con más frecuencia problemas digestivos, como el colon irritable, la celiaquía o el *Helicobacter*. Y en muchas, cuando el intestino mejora, los dolores de cabeza también bajan.
+Intestino y cerebro se hablan todo el rato, en los dos sentidos. Las personas con migraña tienen con más frecuencia problemas digestivos, como el colon irritable, la celiaquía o el *Helicobacter*. Y en algunas, cuando el intestino mejora, los dolores de cabeza también bajan.
 
 Además, si la histamina se te acumula, uno de los síntomas más frecuentes es el dolor de cabeza después de comer o beber ciertas cosas. Te lo cuento en el artículo sobre [la intolerancia a la histamina](/blog/intolerancia-histamina/).
 
@@ -67,6 +73,14 @@ Al cabo de unas semanas suelen aparecer patrones que no habías visto, y con eso
 - Levántate del ordenador cada rato y suelta los hombros.
 - Si tienes migraña con la regla, apúntalo y adelántate esos días: duerme más, come regular y baja el ritmo.
 
+## Tres cosas que conviene saber
+
+**Los calmantes, si los tomas muchos días.** Tomarlos 10 o 15 días al mes durante meses puede hacer que el dolor se mantenga solo. Apunta también eso en el diario. Si te pasa, háblalo con quien te los recetó o con un neurólogo antes de dejarlos de golpe.
+
+**Las luces o zigzags y los anticonceptivos.** Si tienes migraña con esas señales y tomas anticonceptivos con estrógenos, coméntaselo a tu ginecóloga. La combinación sube el riesgo de ictus, y hay otras opciones.
+
+**El dolor que no se parece a los tuyos.** Un dolor brusco y muy fuerte, que llega a lo máximo en segundos, o que viene con fiebre, cuello rígido, debilidad en un lado, o problemas para hablar o para ver, es de urgencias. Llama al 112.
+
 ## Qué miro en consulta
 
 Cuando alguien llega con dolores de cabeza frecuentes, revisamos su diario y buscamos patrones. Miro cómo duerme, cómo come y a qué horas, cómo es su ciclo, cómo está su digestión y si hay algo, como la histamina o un intestino irritado, que esté sumando. También miro la parte corporal: el cuello, los hombros y la mandíbula.
@@ -78,6 +92,9 @@ Si tu dolor de cabeza llega con la regla y además la regla te duele, te puede i
 ## Referencias
 
 - Arzani M et al. Gut-brain Axis and migraine headache: a comprehensive review. *J Headache Pain*. 2020;21(1):15.
+- Goadsby PJ et al. Pathophysiology of Migraine: A Disorder of Sensory Processing. *Physiol Rev*. 2017;97(2):553-622. doi:10.1152/physrev.00034.2015
+- Ashina S et al. Medication overuse headache. *Nat Rev Dis Primers*. 2023;9(1):5.
+- Sacco S et al. Hormonal contraceptives and risk of ischemic stroke in women with migraine: a consensus statement from the European Headache Federation (EHF) and the European Society of Contraception and Reproductive Health (ESC). *J Headache Pain*. 2017;18(1):108. doi:10.1186/s10194-017-0815-1
 - Kelman L. The triggers or precipitants of the acute migraine attack. *Cephalalgia*. 2007;27(5):394-402.
 - Vetvik KG, MacGregor EA. Menstrual migraine: a distinct disorder needing greater recognition. *Lancet Neurol*. 2021;20(4):304-315.
 - Varkey E et al. Exercise as migraine prophylaxis: a randomized study using relaxation and topiramate as controls. *Cephalalgia*. 2011;31(14):1428-1438.

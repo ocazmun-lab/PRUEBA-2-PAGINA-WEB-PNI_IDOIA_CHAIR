@@ -62,7 +62,9 @@ Si tienes intolerancia a la histamina, los fermentados, que en general cuidan la
 
 ## Cómo se sabe si es esto
 
-No hay una prueba única que lo confirme. La medición de DAO en sangre no es fiable para diagnosticarla por sí sola. Lo que mejor funciona es apuntar lo que comes y lo que notas, probar unas semanas a comer con poca histamina y después ir reintroduciendo los alimentos para ver cuáles toleras y en qué cantidad.
+Lo primero es descartar una alergia. Las ronchas, la cara roja o el corazón acelerado después de comer también pueden venir de ahí, y eso lo estudia el alergólogo. Si se te hincha la cara o la garganta, o te cuesta respirar, llama al 112.
+
+Para la intolerancia a la histamina no hay una prueba única que la confirme. La medición de DAO en sangre no es fiable para diagnosticarla por sí sola. Lo que mejor funciona es apuntar lo que comes y lo que notas, probar unas semanas a comer con poca histamina y después ir reintroduciendo los alimentos para ver cuáles toleras y en qué cantidad.
 
 Mejor hacerlo con ayuda. Muchas dietas bajas en histamina quitan alimentos que no hace falta quitar, y acabas comiendo cada vez menos cosas.
 
@@ -87,4 +89,5 @@ Si cada primavera lo pasas mal con el polen, te puede interesar el artículo sob
 - Maintz L, Novak N. Histamine and histamine intolerance. *Am J Clin Nutr*. 2007;85(5):1185-1196.
 - Comas-Basté O et al. Histamine Intolerance: The Current State of the Art. *Biomolecules*. 2020;10(8):1181.
 - Schnedl WJ et al. Evaluation of symptoms and symptom combinations in histamine intolerance. *Intest Res*. 2019;17(3):427-433.
+- Sánchez-Pérez S et al. Intestinal Dysbiosis in Patients with Histamine Intolerance. *Nutrients*. 2022;14(9):1774. doi:10.3390/nu14091774
 - Sánchez-Pérez S et al. Low-Histamine Diets: Is the Exclusion of Foods Justified by Their Histamine Content? *Nutrients*. 2021;13(5):1395.

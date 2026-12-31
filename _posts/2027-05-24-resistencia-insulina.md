@@ -34,7 +34,7 @@ Durante años, ese esfuerzo extra funciona: la glucosa se mantiene normal porque
 
 ## Por qué la insulina alta se nota
 
-La insulina alta hace que tu cuerpo guarde grasa con facilidad, sobre todo en la tripa, y que le cueste usarla. Por eso cuesta tanto adelgazar aunque comas poco.
+La insulina alta hace que tu cuerpo guarde grasa con facilidad, sobre todo en la tripa, y que le cueste usarla. Es una de las piezas que hacen que bajar de peso cueste más, junto con el sueño, el músculo y lo que comes.
 
 También hace que la glucosa suba y baje con más fuerza. Después de una comida rica en harinas y azúcar, la insulina la baja de golpe, y esa bajada es la que te da sueño, hambre y ganas de dulce. Te lo cuento en el artículo sobre [los antojos de dulce](/blog/antojos-de-dulce/).
 
@@ -50,7 +50,13 @@ En las mujeres, además, la insulina alta estimula a los ovarios a fabricar más
 
 ## Qué mirar en la analítica
 
-La glucosa en ayunas sola se queda corta, porque es lo último que se altera. Conviene mirar también la insulina en ayunas, la hemoglobina glicosilada y los triglicéridos, y leerlos juntos con rangos funcionales. Eso lo hago en consulta, porque cada valor se entiende mejor al lado de los demás y de cómo te encuentras.
+La glucosa en ayunas sola se queda corta, porque es lo último que se altera. Conviene mirar también:
+
+- **La insulina en ayunas.** Dice cuánto tiene que esforzarse el páncreas para mantener la glucosa a raya. Con la glucosa y la insulina se calcula un índice, el HOMA, que da una idea de la resistencia.
+- **La hemoglobina glicosilada.** Es la media de tu glucosa en los últimos dos o tres meses. La de ayunas solo cuenta cómo estabas esa mañana.
+- **Los triglicéridos.** Suelen subir cuando el hígado recibe más azúcar del que puede usar y lo convierte en grasa.
+
+Los leo juntos y con rangos funcionales, porque cada valor se entiende mejor al lado de los demás y de cómo te encuentras.
 
 ## Lo que puedes hacer desde hoy
 
@@ -70,6 +76,8 @@ Cuando alguien llega con cansancio después de comer, antojos o una tripa que no
 ## Referencias
 
 - Petersen MC, Shulman GI. Mechanisms of Insulin Action and Insulin Resistance. *Physiol Rev*. 2018;98(4):2133-2223.
+- Mauvais-Jarvis F, Clegg DJ, Hevener AL. The role of estrogens in control of energy balance and glucose homeostasis. *Endocr Rev*. 2013;34(3):309-338. doi:10.1210/er.2012-1055
+- Matthews DR et al. Homeostasis model assessment: insulin resistance and beta-cell function from fasting plasma glucose and insulin concentrations in man. *Diabetologia*. 1985;28(7):412-419.
 - Spiegel K, Leproult R, Van Cauter E. Impact of sleep debt on metabolic and endocrine function. *Lancet*. 1999;354(9188):1435-1439.
 - Westcott WL. Resistance training is medicine: effects of strength training on health. *Curr Sports Med Rep*. 2012;11(4):209-216.
 - Reynolds AN et al. Advice to walk after meals is more effective for lowering postprandial glycaemia in type 2 diabetes mellitus than advice that does not specify timing. *Diabetologia*. 2016;59(12):2572-2578.

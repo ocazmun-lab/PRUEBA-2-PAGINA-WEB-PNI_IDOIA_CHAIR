@@ -22,7 +22,7 @@ Tu intestino funciona con rutina. Se acostumbra a unas horas de comida, de sueñ
 
 **El viaje.** Muchas horas sentada, beber poco para no tener que ir al baño en el coche o en el avión y, a veces, cambiar de huso horario. Tu microbiota también tiene su ritmo de día y de noche, y el jet lag la desordena.
 
-**El baño que no es el tuyo.** A muchas personas les cuesta ir fuera de casa, y aguantar las ganas un día y otro es una de las causas más frecuentes del estreñimiento de vacaciones.
+**El baño que no es el tuyo.** A muchas personas les cuesta ir fuera de casa, y aguantar las ganas un día y otro acaba en estreñimiento.
 
 **Lo que comes y bebes.** Más comidas fuera, más fritos, más helados, más alcohol y menos verdura. Y en algunos destinos, agua y comida con bacterias a las que tu intestino no está acostumbrado.
 
@@ -30,7 +30,7 @@ Tu intestino funciona con rutina. Se acostumbra a unas horas de comida, de sueñ
 
 ## Estreñimiento de viaje
 
-Es lo más frecuente. Ayuda:
+Es muy habitual, sobre todo los primeros días. Ayuda:
 
 - Mantener, más o menos, la hora del desayuno.
 - Ir al baño después de desayunar, sin prisa, aunque estés de vacaciones. Si en el hotel no tienes taburete, apoya los pies en la papelera o en una mochila para levantar las rodillas.
@@ -49,7 +49,7 @@ Pasa sobre todo cuando viajas a países donde el agua y la comida tienen bacteri
 - Pela tú la fruta. Lo que no puedas pelar o cocinar, mejor no.
 - Lávate las manos antes de comer, sobre todo si vas a comer con la mano.
 
-Si te pasa, lo más importante es beber mucho para no deshidratarte: agua, caldos y sueros de farmacia.
+Si te pasa, lo más importante es beber mucho para no deshidratarte: suero de farmacia, agua y caldos. Si hay sangre o fiebre alta, si no consigues retener líquidos o si dura más de tres días, busca atención allí mismo.
 
 ## Hinchazón en el avión
 
@@ -62,7 +62,7 @@ En el avión la presión de la cabina es más baja y los gases se expanden. Si a
 - Que en cada comida haya algo de verdura y algo de proteína, y lo demás, a disfrutar.
 - Bebe agua a lo largo del día.
 - Muévete: caminar, nadar, montar en bici.
-- Y al volver, nada de «compensar» con ayunos o dietas de castigo. Vuelve a tu rutina y tu cuerpo hará el resto.
+- Y al volver, nada de «compensar» con ayunos o dietas de castigo. Con volver a tus horarios y a tu comida de siempre, en unos días la tripa se coloca.
 
 ## Qué miro en consulta
 
@@ -76,6 +76,7 @@ Si te interesa saber cómo cuidar tu microbiota todo el año, puedes leer el art
 
 - Thaiss CA et al. Transkingdom control of microbiota diurnal oscillations promotes metabolic homeostasis. *Cell*. 2014;159(3):514-529.
 - Steffen R, Hill DR, DuPont HL. Traveler's diarrhea: a clinical review. *JAMA*. 2015;313(1):71-80.
+- Pommergaard HC et al. Flatulence on airplanes: just let it go. *N Z Med J*. 2013;126(1369):68-74.
 - Riddle MS et al. Guidelines for the prevention and treatment of travelers' diarrhea: a graded expert panel report. *J Travel Med*. 2017;24(suppl_1):S57-S74.
 - Modi RM et al. Implementation of a defecation posture modification device: impact on bowel movement patterns in healthy subjects. *J Clin Gastroenterol*. 2019;53(3):216-219.
 - Roenneberg T, Merrow M. The Circadian Clock and Human Health. *Curr Biol*. 2016;26(10):R432-R443.
